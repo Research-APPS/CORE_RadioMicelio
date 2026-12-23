@@ -1,0 +1,2896 @@
+{
+  "nodes": [
+    {
+      "id": "centro:radio-micelio",
+      "type": "Institute",
+      "label": "CORE Radio Micelio"
+    },
+    {
+      "id": "asignatura:ciencias-naturales",
+      "type": "Subject",
+      "label": "Ciencias Naturales",
+      "uuid": "3a365276-1a5b-45ae-8ffd-7805866df07d"
+    },
+    {
+      "id": "material:ciencias-naturales:unidad-hongos",
+      "type": "SubjectMaterial",
+      "label": "Unidad 3: Los hongos"
+    },
+    {
+      "id": "diccionario:ciencias-naturales:vocabulario-natural",
+      "type": "Dictionary",
+      "label": "Vocabulario de Ciencias Naturales"
+    },
+    {
+      "id": "asignatura:emociones",
+      "type": "Subject",
+      "label": "Emociones",
+      "uuid": "67cfc5b1-283b-47ff-89e0-da7216543ed4"
+    },
+    {
+      "id": "material:emociones:intro-emociones",
+      "type": "SubjectMaterial",
+      "label": "Introducción a las emociones"
+    },
+    {
+      "id": "diccionario:emociones:ontoemo",
+      "type": "Dictionary",
+      "label": "Vocabulario emocional"
+    },
+    {
+      "id": "asignatura:geografia",
+      "type": "Subject",
+      "label": "Geografía",
+      "uuid": "734de3d8-c745-483d-a7f8-da3e5e9abe38"
+    },
+    {
+      "id": "diccionario:geografia:mapa-local",
+      "type": "Dictionary",
+      "label": "Mapa del entorno"
+    },
+    {
+      "id": "asignatura:historia",
+      "type": "Subject",
+      "label": "Historia",
+      "uuid": "c3699919-915f-48a4-a3c1-578821e3d9e5"
+    },
+    {
+      "id": "diccionario:historia:patrimonio-local",
+      "type": "Dictionary",
+      "label": "Patrimonio local"
+    },
+    {
+      "id": "asignatura:lengua",
+      "type": "Subject",
+      "label": "Lengua y Literatura",
+      "uuid": "fd66a628-2563-47e6-aaae-19a07fb61d93"
+    },
+    {
+      "id": "material:lengua:poesia-emociones",
+      "type": "SubjectMaterial",
+      "label": "La poesía y las emociones"
+    },
+    {
+      "id": "diccionario:lengua:quijote",
+      "type": "Dictionary",
+      "label": "El Quijote"
+    },
+    {
+      "id": "diccionario:lengua:vocabulario-poetico",
+      "type": "Dictionary",
+      "label": "Vocabulario poético"
+    },
+    {
+      "id": "asignatura:micologia",
+      "type": "Subject",
+      "label": "Micología",
+      "uuid": "38b57351-902e-4d32-88b4-d0f1cb3e63ef"
+    },
+    {
+      "id": "material:micologia:intro-micologia",
+      "type": "SubjectMaterial",
+      "label": "Introducción a la micología"
+    },
+    {
+      "id": "diccionario:micologia:ontohongo",
+      "type": "Dictionary",
+      "label": "Vocabulario micológico"
+    },
+    {
+      "id": "asignatura:musica",
+      "type": "Subject",
+      "label": "Música",
+      "uuid": "9d60ddec-d7cf-4aa8-a860-50ad82798e3e"
+    },
+    {
+      "id": "diccionario:musica:vocabulario-musical",
+      "type": "Dictionary",
+      "label": "Vocabulario musical"
+    },
+    {
+      "id": "asignatura:narrativa",
+      "type": "Subject",
+      "label": "Narrativa",
+      "uuid": "815ae787-3fc1-408d-96d0-a61cb250357e"
+    },
+    {
+      "id": "material:narrativa:intro-narrativa",
+      "type": "SubjectMaterial",
+      "label": "Introducción a la narrativa"
+    },
+    {
+      "id": "diccionario:narrativa:ontonarrativa",
+      "type": "Dictionary",
+      "label": "Vocabulario narrativo"
+    },
+    {
+      "id": "asignatura:neurociencia",
+      "type": "Subject",
+      "label": "Neurociencia",
+      "uuid": "4ce3cd63-6f06-4bc1-aff0-c4579333eca7"
+    },
+    {
+      "id": "material:neurociencia:intro-neuro",
+      "type": "SubjectMaterial",
+      "label": "Sistema nervioso y emoción"
+    },
+    {
+      "id": "diccionario:neurociencia:ontoneuro",
+      "type": "Dictionary",
+      "label": "Sistema nervioso"
+    },
+    {
+      "id": "asignatura:quimica",
+      "type": "Subject",
+      "label": "Química",
+      "uuid": "2f7ef323-abb2-40df-81ac-aa0c949586d1"
+    },
+    {
+      "id": "material:quimica:intro-quimica",
+      "type": "SubjectMaterial",
+      "label": "Introducción a la química"
+    },
+    {
+      "id": "diccionario:quimica:ontoquim",
+      "type": "Dictionary",
+      "label": "Vocabulario químico"
+    },
+    {
+      "id": "taxonomia:ecologia",
+      "type": "Taxonomy",
+      "label": "Ecología"
+    },
+    {
+      "id": "taxonomia:quijote",
+      "type": "Taxonomy",
+      "label": "El Quijote"
+    },
+    {
+      "id": "concepto:daee93e5-6ae6-44f0-a805-85a344b43624",
+      "type": "Concept",
+      "label": "Don Quijote",
+      "uuid": "daee93e5-6ae6-44f0-a805-85a344b43624"
+    },
+    {
+      "id": "concepto:a4aa9fd2-4b69-4553-b2ca-0ba3aa23fabd",
+      "type": "Concept",
+      "label": "Dulcinea del Toboso",
+      "uuid": "a4aa9fd2-4b69-4553-b2ca-0ba3aa23fabd"
+    },
+    {
+      "id": "concepto:d2702c7d-2a6a-4ecc-b98f-b3a60e43cb80",
+      "type": "Concept",
+      "label": "Sancho Panza",
+      "uuid": "d2702c7d-2a6a-4ecc-b98f-b3a60e43cb80"
+    },
+    {
+      "id": "taxonomia:emociones",
+      "type": "Taxonomy",
+      "label": "Emociones (#ontoEmo)"
+    },
+    {
+      "id": "concepto:bd38a46e-7fdf-4dc8-b1d2-a8de865f5890",
+      "type": "Concept",
+      "label": "Contexto expresivo",
+      "uuid": "bd38a46e-7fdf-4dc8-b1d2-a8de865f5890"
+    },
+    {
+      "id": "concepto:c1ad752b-172c-41a1-94fe-584087919576",
+      "type": "Concept",
+      "label": "Causa / estímulo",
+      "uuid": "c1ad752b-172c-41a1-94fe-584087919576"
+    },
+    {
+      "id": "concepto:c05f5a0d-42f6-40db-bb8c-03e6e7ff6900",
+      "type": "Concept",
+      "label": "Escena narrativa",
+      "uuid": "c05f5a0d-42f6-40db-bb8c-03e6e7ff6900"
+    },
+    {
+      "id": "concepto:be5f87c8-8be4-4fc0-8173-74009d31d215",
+      "type": "Concept",
+      "label": "Expresión corporal",
+      "uuid": "be5f87c8-8be4-4fc0-8173-74009d31d215"
+    },
+    {
+      "id": "concepto:7c5e29ef-e97d-4992-86ea-331a4b68716d",
+      "type": "Concept",
+      "label": "Personaje afectado",
+      "uuid": "7c5e29ef-e97d-4992-86ea-331a4b68716d"
+    },
+    {
+      "id": "concepto:62c8ff41-171f-4fd2-9e36-ef9e689f2e78",
+      "type": "Concept",
+      "label": "Dimensiones (EmotionML / ONYX)",
+      "uuid": "62c8ff41-171f-4fd2-9e36-ef9e689f2e78"
+    },
+    {
+      "id": "concepto:c52414f8-19c3-4020-8fca-e36424a4415b",
+      "type": "Concept",
+      "label": "Activación",
+      "uuid": "c52414f8-19c3-4020-8fca-e36424a4415b"
+    },
+    {
+      "id": "concepto:ce2ce428-71ea-4914-9406-79bec9649702",
+      "type": "Concept",
+      "label": "Dominancia",
+      "uuid": "ce2ce428-71ea-4914-9406-79bec9649702"
+    },
+    {
+      "id": "concepto:db5b9658-db8f-4c82-9ecd-dbdb46d2fa10",
+      "type": "Concept",
+      "label": "Intensidad",
+      "uuid": "db5b9658-db8f-4c82-9ecd-dbdb46d2fa10"
+    },
+    {
+      "id": "concepto:87190a59-9e40-460f-b213-7e42cf0848b5",
+      "type": "Concept",
+      "label": "Valencia",
+      "uuid": "87190a59-9e40-460f-b213-7e42cf0848b5"
+    },
+    {
+      "id": "concepto:288b189b-34bf-4ff0-9c39-a3a97739190e",
+      "type": "Concept",
+      "label": "Emoción",
+      "uuid": "288b189b-34bf-4ff0-9c39-a3a97739190e"
+    },
+    {
+      "id": "concepto:cb807377-90ad-445f-a13c-3e957563ea7d",
+      "type": "Concept",
+      "label": "Estados de ánimo",
+      "uuid": "cb807377-90ad-445f-a13c-3e957563ea7d"
+    },
+    {
+      "id": "concepto:d3d33011-c675-4129-834c-9fe1e93cdf4d",
+      "type": "Concept",
+      "label": "Ansiedad",
+      "uuid": "d3d33011-c675-4129-834c-9fe1e93cdf4d"
+    },
+    {
+      "id": "concepto:2a4badc1-d8e2-41fa-9c8c-546e61379634",
+      "type": "Concept",
+      "label": "Calma",
+      "uuid": "2a4badc1-d8e2-41fa-9c8c-546e61379634"
+    },
+    {
+      "id": "concepto:25cb296a-79da-407b-bd89-6a495d00819b",
+      "type": "Concept",
+      "label": "Euforia",
+      "uuid": "25cb296a-79da-407b-bd89-6a495d00819b"
+    },
+    {
+      "id": "concepto:8d532291-83e0-4186-9378-f8f7403085b8",
+      "type": "Concept",
+      "label": "Melancolía",
+      "uuid": "8d532291-83e0-4186-9378-f8f7403085b8"
+    },
+    {
+      "id": "concepto:8477a150-5141-41bb-9bdf-d8b71d262688",
+      "type": "Concept",
+      "label": "Sentimientos",
+      "uuid": "8477a150-5141-41bb-9bdf-d8b71d262688"
+    },
+    {
+      "id": "concepto:18d68a43-0d27-47c5-8ffc-692543b1f6aa",
+      "type": "Concept",
+      "label": "Empatía",
+      "uuid": "18d68a43-0d27-47c5-8ffc-692543b1f6aa"
+    },
+    {
+      "id": "concepto:f1ddbe6d-8f54-48c6-b104-00e7680c159d",
+      "type": "Concept",
+      "label": "Nostalgia",
+      "uuid": "f1ddbe6d-8f54-48c6-b104-00e7680c159d"
+    },
+    {
+      "id": "concepto:da458e33-f25c-4918-9fbf-da518aa10e28",
+      "type": "Concept",
+      "label": "Vergüenza",
+      "uuid": "da458e33-f25c-4918-9fbf-da518aa10e28"
+    },
+    {
+      "id": "concepto:f2eedc01-833b-4f0e-a652-5c2be7d2138b",
+      "type": "Concept",
+      "label": "Tipos básicos",
+      "uuid": "f2eedc01-833b-4f0e-a652-5c2be7d2138b"
+    },
+    {
+      "id": "concepto:3f4fa5a0-8847-4af6-a2ed-da5701e39abb",
+      "type": "Concept",
+      "label": "Alegría",
+      "uuid": "3f4fa5a0-8847-4af6-a2ed-da5701e39abb"
+    },
+    {
+      "id": "concepto:bef99a98-0f1f-4d94-a3e6-54de1456c4e8",
+      "type": "Concept",
+      "label": "Asco",
+      "uuid": "bef99a98-0f1f-4d94-a3e6-54de1456c4e8"
+    },
+    {
+      "id": "concepto:d71627ec-c7e1-43ff-a523-51eb0a45a5cc",
+      "type": "Concept",
+      "label": "Ira",
+      "uuid": "d71627ec-c7e1-43ff-a523-51eb0a45a5cc"
+    },
+    {
+      "id": "concepto:74ea59b9-1f2c-4998-9e22-795c41036323",
+      "type": "Concept",
+      "label": "Miedo",
+      "uuid": "74ea59b9-1f2c-4998-9e22-795c41036323"
+    },
+    {
+      "id": "concepto:18648da5-f184-4f4f-880d-9371c613d653",
+      "type": "Concept",
+      "label": "Sorpresa",
+      "uuid": "18648da5-f184-4f4f-880d-9371c613d653"
+    },
+    {
+      "id": "concepto:61078839-6070-4229-a6bd-ec2c6f60a385",
+      "type": "Concept",
+      "label": "Tristeza",
+      "uuid": "61078839-6070-4229-a6bd-ec2c6f60a385"
+    },
+    {
+      "id": "taxonomia:hongos",
+      "type": "Taxonomy",
+      "label": "Hongos (#ontoHongo)"
+    },
+    {
+      "id": "concepto:e8d514b0-b32e-41ca-a83e-3b5b00ddd8b6",
+      "type": "Concept",
+      "label": "Anatomía fúngica",
+      "uuid": "e8d514b0-b32e-41ca-a83e-3b5b00ddd8b6"
+    },
+    {
+      "id": "concepto:7605edd0-cbe2-4362-8342-15d8e4ba7548",
+      "type": "Concept",
+      "label": "Ascocarpo",
+      "uuid": "7605edd0-cbe2-4362-8342-15d8e4ba7548"
+    },
+    {
+      "id": "concepto:075d5a4d-569b-4e60-926d-59a65d07986c",
+      "type": "Concept",
+      "label": "Basidio",
+      "uuid": "075d5a4d-569b-4e60-926d-59a65d07986c"
+    },
+    {
+      "id": "concepto:954b703a-1286-4db7-a7c3-7f2dee0f07c9",
+      "type": "Concept",
+      "label": "Conidióforo",
+      "uuid": "954b703a-1286-4db7-a7c3-7f2dee0f07c9"
+    },
+    {
+      "id": "concepto:9ae261aa-97f0-4ef4-9adf-419ffe1050ed",
+      "type": "Concept",
+      "label": "Conidio",
+      "uuid": "9ae261aa-97f0-4ef4-9adf-419ffe1050ed"
+    },
+    {
+      "id": "concepto:8f648a33-92c0-457b-acc7-f077477a5aee",
+      "type": "Concept",
+      "label": "Espora",
+      "uuid": "8f648a33-92c0-457b-acc7-f077477a5aee"
+    },
+    {
+      "id": "concepto:b40d90cf-1be2-49b2-a0b8-d1916ac03e35",
+      "type": "Concept",
+      "label": "Cuerpo fructífero",
+      "uuid": "b40d90cf-1be2-49b2-a0b8-d1916ac03e35"
+    },
+    {
+      "id": "concepto:5cf452c6-6041-470e-bf96-8bb067697e90",
+      "type": "Concept",
+      "label": "Hifa",
+      "uuid": "5cf452c6-6041-470e-bf96-8bb067697e90"
+    },
+    {
+      "id": "concepto:a50e2f1e-0012-4d16-8e71-ed1c5bbfc71d",
+      "type": "Concept",
+      "label": "Micelio",
+      "uuid": "a50e2f1e-0012-4d16-8e71-ed1c5bbfc71d"
+    },
+    {
+      "id": "concepto:8bfc813f-3853-410a-a86e-1eacd5ae36b8",
+      "type": "Concept",
+      "label": "Aplicaciones",
+      "uuid": "8bfc813f-3853-410a-a86e-1eacd5ae36b8"
+    },
+    {
+      "id": "concepto:cfb15e64-fa3d-411e-b009-43a50fb7097a",
+      "type": "Concept",
+      "label": "Alimentación",
+      "uuid": "cfb15e64-fa3d-411e-b009-43a50fb7097a"
+    },
+    {
+      "id": "concepto:af88c2f4-1598-4694-bf2d-7fe099eba787",
+      "type": "Concept",
+      "label": "Biotecnología",
+      "uuid": "af88c2f4-1598-4694-bf2d-7fe099eba787"
+    },
+    {
+      "id": "concepto:e71b6b0c-07ef-4fc4-9c61-21e163346187",
+      "type": "Concept",
+      "label": "Dispersión",
+      "uuid": "e71b6b0c-07ef-4fc4-9c61-21e163346187"
+    },
+    {
+      "id": "concepto:f2c68000-f841-4329-bca5-a143995b900c",
+      "type": "Concept",
+      "label": "Medicina",
+      "uuid": "f2c68000-f841-4329-bca5-a143995b900c"
+    },
+    {
+      "id": "concepto:a0ab1c4e-4acc-4c7b-b04a-e284d409789d",
+      "type": "Concept",
+      "label": "Ciclo vital",
+      "uuid": "a0ab1c4e-4acc-4c7b-b04a-e284d409789d"
+    },
+    {
+      "id": "concepto:02b9f16a-e0ca-4723-839f-83f604ae95d7",
+      "type": "Concept",
+      "label": "Crecimiento",
+      "uuid": "02b9f16a-e0ca-4723-839f-83f604ae95d7"
+    },
+    {
+      "id": "concepto:b50b2546-edd9-42ab-8c88-acc423816c2d",
+      "type": "Concept",
+      "label": "Fructificación",
+      "uuid": "b50b2546-edd9-42ab-8c88-acc423816c2d"
+    },
+    {
+      "id": "concepto:92fd4754-b695-48b4-8b47-8bce9b42d39e",
+      "type": "Concept",
+      "label": "Germinación",
+      "uuid": "92fd4754-b695-48b4-8b47-8bce9b42d39e"
+    },
+    {
+      "id": "concepto:d228383a-3244-40f7-bf23-c96d1771139e",
+      "type": "Concept",
+      "label": "Ecología",
+      "uuid": "d228383a-3244-40f7-bf23-c96d1771139e"
+    },
+    {
+      "id": "concepto:abb98c36-8d0f-469c-8789-14b530234d26",
+      "type": "Concept",
+      "label": "Bosque",
+      "uuid": "abb98c36-8d0f-469c-8789-14b530234d26"
+    },
+    {
+      "id": "concepto:01721074-deaa-476d-9ae9-bff1d606db6b",
+      "type": "Concept",
+      "label": "Micorrízico",
+      "uuid": "01721074-deaa-476d-9ae9-bff1d606db6b"
+    },
+    {
+      "id": "concepto:bd4c1906-42f3-43ec-99a4-86fafcd264b8",
+      "type": "Concept",
+      "label": "Parásito",
+      "uuid": "bd4c1906-42f3-43ec-99a4-86fafcd264b8"
+    },
+    {
+      "id": "concepto:ba036efd-4ffb-4c78-b6bd-25b25dac9f77",
+      "type": "Concept",
+      "label": "Saprófito",
+      "uuid": "ba036efd-4ffb-4c78-b6bd-25b25dac9f77"
+    },
+    {
+      "id": "concepto:754499ce-526c-4ced-84e0-159371fa7e5f",
+      "type": "Concept",
+      "label": "Hongos ibéricos",
+      "uuid": "754499ce-526c-4ced-84e0-159371fa7e5f"
+    },
+    {
+      "id": "concepto:3ed9a31f-594f-4674-b93b-4bb114ca9b92",
+      "type": "Concept",
+      "label": "Taxonomía",
+      "uuid": "3ed9a31f-594f-4674-b93b-4bb114ca9b92"
+    },
+    {
+      "id": "concepto:2323c526-703a-448d-8fb9-41a115a3d03a",
+      "type": "Concept",
+      "label": "Ascomycota",
+      "uuid": "2323c526-703a-448d-8fb9-41a115a3d03a"
+    },
+    {
+      "id": "concepto:9c6b497f-805c-4dd5-9f09-9845b4be41ad",
+      "type": "Concept",
+      "label": "Basidiomycota",
+      "uuid": "9c6b497f-805c-4dd5-9f09-9845b4be41ad"
+    },
+    {
+      "id": "concepto:3dd598c9-dd5f-4ac1-99d2-3a3a74869a91",
+      "type": "Concept",
+      "label": "Mucoromycota",
+      "uuid": "3dd598c9-dd5f-4ac1-99d2-3a3a74869a91"
+    },
+    {
+      "id": "concepto:b93ea054-d8b3-4e03-8bae-cb3f29272f95",
+      "type": "Concept",
+      "label": "¿Qué es un hongo?",
+      "uuid": "b93ea054-d8b3-4e03-8bae-cb3f29272f95"
+    },
+    {
+      "id": "taxonomia:lugares",
+      "type": "Taxonomy",
+      "label": "Lugares del municipio"
+    },
+    {
+      "id": "taxonomia:metaforas",
+      "type": "Taxonomy",
+      "label": "Metáforas"
+    },
+    {
+      "id": "taxonomia:narrativa",
+      "type": "Taxonomy",
+      "label": "Narrativa — estructural (#ontoNarrativa)"
+    },
+    {
+      "id": "concepto:98793491-4e68-40a6-9343-c30af3ff27ff",
+      "type": "Concept",
+      "label": "Conflicto",
+      "uuid": "98793491-4e68-40a6-9343-c30af3ff27ff"
+    },
+    {
+      "id": "concepto:d1623417-2ea4-414e-bef0-5cb73f00587e",
+      "type": "Concept",
+      "label": "Reconocimiento",
+      "uuid": "d1623417-2ea4-414e-bef0-5cb73f00587e"
+    },
+    {
+      "id": "concepto:c35d189c-515b-46c9-ade6-29f0d66cd989",
+      "type": "Concept",
+      "label": "Transformación",
+      "uuid": "c35d189c-515b-46c9-ade6-29f0d66cd989"
+    },
+    {
+      "id": "concepto:2b3da8ea-a8c0-4259-982e-6bf4b1d0ef31",
+      "type": "Concept",
+      "label": "Autor",
+      "uuid": "2b3da8ea-a8c0-4259-982e-6bf4b1d0ef31"
+    },
+    {
+      "id": "concepto:f9ee02a4-4bcd-4454-9def-36b3da2345f4",
+      "type": "Concept",
+      "label": "Evento",
+      "uuid": "f9ee02a4-4bcd-4454-9def-36b3da2345f4"
+    },
+    {
+      "id": "concepto:424ee7d9-6579-42be-8177-40f9570e48c0",
+      "type": "Concept",
+      "label": "Grupo",
+      "uuid": "424ee7d9-6579-42be-8177-40f9570e48c0"
+    },
+    {
+      "id": "concepto:c1111623-8392-48a4-8426-f3b714f4a2b6",
+      "type": "Concept",
+      "label": "Lugar",
+      "uuid": "c1111623-8392-48a4-8426-f3b714f4a2b6"
+    },
+    {
+      "id": "concepto:528c8ae7-c8b3-4671-8ada-aca7aab89f88",
+      "type": "Concept",
+      "label": "Objeto",
+      "uuid": "528c8ae7-c8b3-4671-8ada-aca7aab89f88"
+    },
+    {
+      "id": "concepto:e0574823-7f78-4998-bd92-1d59b1abf656",
+      "type": "Concept",
+      "label": "Obra",
+      "uuid": "e0574823-7f78-4998-bd92-1d59b1abf656"
+    },
+    {
+      "id": "concepto:0749b554-896d-432b-a21d-743eb744f2d2",
+      "type": "Concept",
+      "label": "Personaje",
+      "uuid": "0749b554-896d-432b-a21d-743eb744f2d2"
+    },
+    {
+      "id": "taxonomia:narrativa-arquetipico",
+      "type": "Taxonomy",
+      "label": "Narrativa — figuras (#ontoNarrativa)"
+    },
+    {
+      "id": "concepto:ada221b2-1ac5-4564-8e58-452b78added2",
+      "type": "Concept",
+      "label": "Antagonista",
+      "uuid": "ada221b2-1ac5-4564-8e58-452b78added2"
+    },
+    {
+      "id": "concepto:d1934c3c-9433-4029-ac10-e1aee7c680cb",
+      "type": "Concept",
+      "label": "Doncella",
+      "uuid": "d1934c3c-9433-4029-ac10-e1aee7c680cb"
+    },
+    {
+      "id": "concepto:c97d3867-d95d-4a66-a6f5-e4c4ea7205a0",
+      "type": "Concept",
+      "label": "Guardián",
+      "uuid": "c97d3867-d95d-4a66-a6f5-e4c4ea7205a0"
+    },
+    {
+      "id": "concepto:ad00b8eb-41a0-4222-bc7c-a02f123b622e",
+      "type": "Concept",
+      "label": "Héroe idealista",
+      "uuid": "ad00b8eb-41a0-4222-bc7c-a02f123b622e"
+    },
+    {
+      "id": "concepto:1077f72a-1bb1-499c-9f61-e7df4b358690",
+      "type": "Concept",
+      "label": "Mentor",
+      "uuid": "1077f72a-1bb1-499c-9f61-e7df4b358690"
+    },
+    {
+      "id": "concepto:5e5c1c85-371e-4d8b-9f66-6145123fdbba",
+      "type": "Concept",
+      "label": "Sombra",
+      "uuid": "5e5c1c85-371e-4d8b-9f66-6145123fdbba"
+    },
+    {
+      "id": "concepto:57cffbea-6eb8-4d04-ae16-470d9d2fb51d",
+      "type": "Concept",
+      "label": "Trickster",
+      "uuid": "57cffbea-6eb8-4d04-ae16-470d9d2fb51d"
+    },
+    {
+      "id": "taxonomia:narrativa-tematico",
+      "type": "Taxonomy",
+      "label": "Narrativa — motivos (#ontoNarrativa)"
+    },
+    {
+      "id": "concepto:343ade09-213e-49df-aa5c-828f7a7e1a07",
+      "type": "Concept",
+      "label": "Asesinato",
+      "uuid": "343ade09-213e-49df-aa5c-828f7a7e1a07"
+    },
+    {
+      "id": "concepto:c5696875-7cf0-4d13-bc1a-c3d49ea18fe6",
+      "type": "Concept",
+      "label": "Boda",
+      "uuid": "c5696875-7cf0-4d13-bc1a-c3d49ea18fe6"
+    },
+    {
+      "id": "concepto:1c9d7603-1a09-42af-b5b4-ddb1394a82f4",
+      "type": "Concept",
+      "label": "Descubrimiento",
+      "uuid": "1c9d7603-1a09-42af-b5b4-ddb1394a82f4"
+    },
+    {
+      "id": "concepto:3f93e161-b615-4523-b6df-8189b72b2104",
+      "type": "Concept",
+      "label": "Duelo",
+      "uuid": "3f93e161-b615-4523-b6df-8189b72b2104"
+    },
+    {
+      "id": "concepto:2e92d1e5-216a-433a-9b12-c51199bd6976",
+      "type": "Concept",
+      "label": "Encierro",
+      "uuid": "2e92d1e5-216a-433a-9b12-c51199bd6976"
+    },
+    {
+      "id": "concepto:7ad9559f-dce3-45ce-a26c-b84719aaf71d",
+      "type": "Concept",
+      "label": "Exilio",
+      "uuid": "7ad9559f-dce3-45ce-a26c-b84719aaf71d"
+    },
+    {
+      "id": "concepto:5f1516e4-2275-4a16-9b4c-74b88f14aa95",
+      "type": "Concept",
+      "label": "Revelación",
+      "uuid": "5f1516e4-2275-4a16-9b4c-74b88f14aa95"
+    },
+    {
+      "id": "concepto:b11e14e6-7acf-4279-ad48-4aec85f04a61",
+      "type": "Concept",
+      "label": "Traición",
+      "uuid": "b11e14e6-7acf-4279-ad48-4aec85f04a61"
+    },
+    {
+      "id": "taxonomia:narrativa-simbolico",
+      "type": "Taxonomy",
+      "label": "Narrativa — símbolos (#ontoNarrativa)"
+    },
+    {
+      "id": "concepto:cb098c5f-7776-41cf-97e0-9451f79e3bad",
+      "type": "Concept",
+      "label": "Agua",
+      "uuid": "cb098c5f-7776-41cf-97e0-9451f79e3bad"
+    },
+    {
+      "id": "concepto:8e2a0a63-9e5c-4c9b-9365-d1637777557d",
+      "type": "Concept",
+      "label": "Camino",
+      "uuid": "8e2a0a63-9e5c-4c9b-9365-d1637777557d"
+    },
+    {
+      "id": "concepto:a9e2d0d2-4297-42a0-a888-c0ed6cbc90f0",
+      "type": "Concept",
+      "label": "Fuego",
+      "uuid": "a9e2d0d2-4297-42a0-a888-c0ed6cbc90f0"
+    },
+    {
+      "id": "concepto:81f3ca94-85bc-4518-8890-ad51e27a397b",
+      "type": "Concept",
+      "label": "Símbolo",
+      "uuid": "81f3ca94-85bc-4518-8890-ad51e27a397b"
+    },
+    {
+      "id": "taxonomia:neurociencia",
+      "type": "Taxonomy",
+      "label": "Neurociencia (#ontoNeuro)"
+    },
+    {
+      "id": "concepto:a8e33395-39ff-4aca-b53f-4d245d52bb27",
+      "type": "Concept",
+      "label": "Correlatos de la emoción",
+      "uuid": "a8e33395-39ff-4aca-b53f-4d245d52bb27"
+    },
+    {
+      "id": "concepto:5377e799-c0c3-466c-b9a8-27c964051a91",
+      "type": "Concept",
+      "label": "Memoria emocional",
+      "uuid": "5377e799-c0c3-466c-b9a8-27c964051a91"
+    },
+    {
+      "id": "concepto:e5663916-5437-44a3-bce8-fc352e085b1f",
+      "type": "Concept",
+      "label": "Procesamiento afectivo",
+      "uuid": "e5663916-5437-44a3-bce8-fc352e085b1f"
+    },
+    {
+      "id": "concepto:dcf57752-8f2a-4cd8-bfc8-a48d935cedc5",
+      "type": "Concept",
+      "label": "Respuesta al estrés",
+      "uuid": "dcf57752-8f2a-4cd8-bfc8-a48d935cedc5"
+    },
+    {
+      "id": "concepto:65ca9e4b-9ed4-487d-ad67-152807d3f499",
+      "type": "Concept",
+      "label": "Sistema nervioso",
+      "uuid": "65ca9e4b-9ed4-487d-ad67-152807d3f499"
+    },
+    {
+      "id": "concepto:a44c89ae-a777-42ed-95c6-0c1885b0e780",
+      "type": "Concept",
+      "label": "Neurona",
+      "uuid": "a44c89ae-a777-42ed-95c6-0c1885b0e780"
+    },
+    {
+      "id": "concepto:e6664e91-fc3d-4cfa-ad09-43bbd943af7c",
+      "type": "Concept",
+      "label": "Neurotransmisores",
+      "uuid": "e6664e91-fc3d-4cfa-ad09-43bbd943af7c"
+    },
+    {
+      "id": "concepto:263c28d5-5857-4e91-a9b4-2fa7b05b2028",
+      "type": "Concept",
+      "label": "Dopamina",
+      "uuid": "263c28d5-5857-4e91-a9b4-2fa7b05b2028"
+    },
+    {
+      "id": "concepto:8c59a10a-d327-43ed-a99d-64029dbfe371",
+      "type": "Concept",
+      "label": "Noradrenalina",
+      "uuid": "8c59a10a-d327-43ed-a99d-64029dbfe371"
+    },
+    {
+      "id": "concepto:077b4ead-2b9d-4448-9204-3f147540f8f9",
+      "type": "Concept",
+      "label": "Serotonina",
+      "uuid": "077b4ead-2b9d-4448-9204-3f147540f8f9"
+    },
+    {
+      "id": "concepto:f383c437-529b-4174-847a-d3c2ece2d316",
+      "type": "Concept",
+      "label": "Regiones cerebrales",
+      "uuid": "f383c437-529b-4174-847a-d3c2ece2d316"
+    },
+    {
+      "id": "concepto:6006200e-7524-44ef-a902-014d855e66db",
+      "type": "Concept",
+      "label": "Amígdala",
+      "uuid": "6006200e-7524-44ef-a902-014d855e66db"
+    },
+    {
+      "id": "concepto:3dd5f2b0-7d3d-458c-b1b6-20a269b55aa2",
+      "type": "Concept",
+      "label": "Corteza prefrontal",
+      "uuid": "3dd5f2b0-7d3d-458c-b1b6-20a269b55aa2"
+    },
+    {
+      "id": "concepto:ed27a37c-90e6-434a-9822-8d6d04a64739",
+      "type": "Concept",
+      "label": "Hipocampo",
+      "uuid": "ed27a37c-90e6-434a-9822-8d6d04a64739"
+    },
+    {
+      "id": "concepto:aec021a8-c26c-46db-a64c-393679c5e8a4",
+      "type": "Concept",
+      "label": "Sinapsis",
+      "uuid": "aec021a8-c26c-46db-a64c-393679c5e8a4"
+    },
+    {
+      "id": "concepto:aed2dfec-eb80-427f-9494-34d7d15fba34",
+      "type": "Concept",
+      "label": "Sistemas",
+      "uuid": "aed2dfec-eb80-427f-9494-34d7d15fba34"
+    },
+    {
+      "id": "concepto:8b0673ab-fe84-44eb-9837-acf25b762244",
+      "type": "Concept",
+      "label": "Sistema límbico",
+      "uuid": "8b0673ab-fe84-44eb-9837-acf25b762244"
+    },
+    {
+      "id": "concepto:d8ca371c-8d02-46f7-91b4-0b24397eb0e9",
+      "type": "Concept",
+      "label": "Tronco encefálico",
+      "uuid": "d8ca371c-8d02-46f7-91b4-0b24397eb0e9"
+    },
+    {
+      "id": "taxonomia:quimica",
+      "type": "Taxonomy",
+      "label": "Química (#ontoQuim)"
+    },
+    {
+      "id": "concepto:f719c1fd-a381-413a-bbe5-6f0d9b40c88a",
+      "type": "Concept",
+      "label": "Química",
+      "uuid": "f719c1fd-a381-413a-bbe5-6f0d9b40c88a"
+    },
+    {
+      "id": "concepto:706804fe-5831-4413-ad7d-e28440993f33",
+      "type": "Concept",
+      "label": "Estructura atómica",
+      "uuid": "706804fe-5831-4413-ad7d-e28440993f33"
+    },
+    {
+      "id": "concepto:7f979df9-d137-4a5f-a676-bfe6e676c170",
+      "type": "Concept",
+      "label": "Electrones de valencia",
+      "uuid": "7f979df9-d137-4a5f-a676-bfe6e676c170"
+    },
+    {
+      "id": "concepto:d4499efc-c3f6-4376-8181-450a8262d3d2",
+      "type": "Concept",
+      "label": "Enlace químico",
+      "uuid": "d4499efc-c3f6-4376-8181-450a8262d3d2"
+    },
+    {
+      "id": "concepto:52cbbf95-5a45-43cb-a89c-e2de61b8e9f0",
+      "type": "Concept",
+      "label": "Valencia química",
+      "uuid": "52cbbf95-5a45-43cb-a89c-e2de61b8e9f0"
+    },
+    {
+      "id": "concepto:fcdf071c-7605-462e-b97b-994d58e2f353",
+      "type": "Concept",
+      "label": "Estado de oxidación",
+      "uuid": "fcdf071c-7605-462e-b97b-994d58e2f353"
+    },
+    {
+      "id": "concepto:3afcf6aa-4cab-4da6-860c-df95b9ff88ff",
+      "type": "Concept",
+      "label": "Regla del octeto",
+      "uuid": "3afcf6aa-4cab-4da6-860c-df95b9ff88ff"
+    },
+    {
+      "id": "taxonomia:tradiciones",
+      "type": "Taxonomy",
+      "label": "Tradiciones"
+    },
+    {
+      "id": "concepto:82f486c0-98d1-4806-b173-6637f72cd6fb",
+      "type": "Concept",
+      "label": "Don Quijote de la Mancha",
+      "uuid": "82f486c0-98d1-4806-b173-6637f72cd6fb"
+    },
+    {
+      "id": "proyecto:PFC-2",
+      "type": "Project",
+      "label": "El bosque y sus sonidos",
+      "uuid": "db277009-498d-4024-8ad2-eeacfb38a488"
+    },
+    {
+      "id": "marcador:bfd1063b-0957-4f4b-8840-9a9740fd38fa",
+      "type": "Marker",
+      "label": "Paisaje sonoro",
+      "status": "selected"
+    },
+    {
+      "id": "marcador:1571f5a1-2b88-4e6f-856f-b53874b2508f",
+      "type": "Marker",
+      "label": "Espora",
+      "status": "interesting"
+    },
+    {
+      "id": "marcador:c72d9a4e-4047-45ff-ad9d-223d522fe94a",
+      "type": "Marker",
+      "label": "Micelio",
+      "status": "used"
+    },
+    {
+      "id": "marcador:2f6f7039-fd00-44bf-9fa8-e5510d5c3051",
+      "type": "Marker",
+      "label": "Bosque",
+      "status": "used"
+    },
+    {
+      "id": "marcador:c5ef54c1-84d4-4596-9cfb-14fc79c9de95",
+      "type": "Marker",
+      "label": "Ecosistema",
+      "status": "cited"
+    },
+    {
+      "id": "actividad:PFC-2:observar-hongos",
+      "type": "Activity",
+      "label": "Observación de hongos"
+    },
+    {
+      "id": "resultado:c373909c-86dc-47fe-8dfa-c2b41c802add",
+      "type": "Result",
+      "label": "ficha-hongos.jsonld",
+      "result_type": "jsonld"
+    },
+    {
+      "id": "proyecto:PFC-1",
+      "type": "Project",
+      "label": "Emociones en un poema",
+      "uuid": "0923bf4e-0955-4a51-b02b-e37961d6d71e"
+    },
+    {
+      "id": "marcador:29808c49-d843-42b7-8aa6-5c39c6dfa1b9",
+      "type": "Marker",
+      "label": "Melodía",
+      "status": "cited"
+    },
+    {
+      "id": "marcador:7513c101-ca44-4b7a-96d7-5a30b492bf4c",
+      "type": "Marker",
+      "label": "Metáfora",
+      "status": "cited"
+    },
+    {
+      "id": "marcador:7132a5a4-7e54-46f8-a0fe-1d40a1c94600",
+      "type": "Marker",
+      "label": "Melancolía",
+      "status": "interesting"
+    },
+    {
+      "id": "marcador:5e5026b6-0802-41c6-aa91-feb00ff6bbb3",
+      "type": "Marker",
+      "label": "Tristeza",
+      "status": "selected"
+    },
+    {
+      "id": "marcador:4371885a-c629-4913-9ace-8a7828a66dc3",
+      "type": "Marker",
+      "label": "Alegría",
+      "status": "used"
+    },
+    {
+      "id": "actividad:PFC-1:analizar-poema",
+      "type": "Activity",
+      "label": "Analizar emociones en un poema"
+    },
+    {
+      "id": "resultado:8ae72c90-8b46-4d9d-a487-0dac9053c898",
+      "type": "Result",
+      "label": "informe-emociones-poema.pdf",
+      "result_type": "report"
+    },
+    {
+      "id": "actividad:PFC-1:observar-hongos",
+      "type": "Activity",
+      "label": "Observación de hongos"
+    },
+    {
+      "id": "resultado:c373909c-86dc-47fe-8dfa-c2b41c802add",
+      "type": "Result",
+      "label": "ficha-hongos.jsonld",
+      "result_type": "jsonld"
+    },
+    {
+      "id": "proyecto:PFC-3",
+      "type": "Project",
+      "label": "Mi pueblo en el mapa",
+      "uuid": "9e8056a8-64d7-4bf8-ae5f-25e266320ba2"
+    },
+    {
+      "id": "marcador:3ca4ceb5-1ab9-42e3-9125-503b80319b5f",
+      "type": "Marker",
+      "label": "Fiesta del pueblo",
+      "status": "cited"
+    },
+    {
+      "id": "marcador:e36ebd58-4121-4a94-bdc4-cf21e85666f2",
+      "type": "Marker",
+      "label": "Río",
+      "status": "selected"
+    },
+    {
+      "id": "marcador:58ed8e86-db84-4487-880d-1c264c8a7e47",
+      "type": "Marker",
+      "label": "Plaza mayor",
+      "status": "used"
+    },
+    {
+      "id": "actividad:PFC-3:mapa-pueblo",
+      "type": "Activity",
+      "label": "Mapa del pueblo"
+    },
+    {
+      "id": "resultado:d9241ed1-bdca-4dad-8386-5e3270dbd170",
+      "type": "Result",
+      "label": "mapa-pueblo.geojson",
+      "result_type": "geojson"
+    }
+  ],
+  "edges": [
+    {
+      "from": "centro:radio-micelio",
+      "to": "asignatura:ciencias-naturales",
+      "relation": "has_subject"
+    },
+    {
+      "from": "asignatura:ciencias-naturales",
+      "to": "material:ciencias-naturales:unidad-hongos",
+      "relation": "has_material"
+    },
+    {
+      "from": "asignatura:ciencias-naturales",
+      "to": "diccionario:ciencias-naturales:vocabulario-natural",
+      "relation": "has_dictionary"
+    },
+    {
+      "from": "asignatura:ciencias-naturales",
+      "to": "taxonomia:ecologia",
+      "relation": "uses_taxonomy",
+      "role": "thematic",
+      "taxonomy_group": ""
+    },
+    {
+      "from": "centro:radio-micelio",
+      "to": "asignatura:emociones",
+      "relation": "has_subject"
+    },
+    {
+      "from": "asignatura:emociones",
+      "to": "material:emociones:intro-emociones",
+      "relation": "has_material"
+    },
+    {
+      "from": "asignatura:emociones",
+      "to": "diccionario:emociones:ontoemo",
+      "relation": "has_dictionary"
+    },
+    {
+      "from": "asignatura:emociones",
+      "to": "taxonomia:emociones",
+      "relation": "uses_taxonomy",
+      "role": "class",
+      "taxonomy_group": ""
+    },
+    {
+      "from": "centro:radio-micelio",
+      "to": "asignatura:geografia",
+      "relation": "has_subject"
+    },
+    {
+      "from": "asignatura:geografia",
+      "to": "diccionario:geografia:mapa-local",
+      "relation": "has_dictionary"
+    },
+    {
+      "from": "asignatura:geografia",
+      "to": "taxonomia:lugares",
+      "relation": "uses_taxonomy",
+      "role": "thematic",
+      "taxonomy_group": ""
+    },
+    {
+      "from": "centro:radio-micelio",
+      "to": "asignatura:historia",
+      "relation": "has_subject"
+    },
+    {
+      "from": "asignatura:historia",
+      "to": "diccionario:historia:patrimonio-local",
+      "relation": "has_dictionary"
+    },
+    {
+      "from": "asignatura:historia",
+      "to": "taxonomia:tradiciones",
+      "relation": "uses_taxonomy",
+      "role": "thematic",
+      "taxonomy_group": ""
+    },
+    {
+      "from": "centro:radio-micelio",
+      "to": "asignatura:lengua",
+      "relation": "has_subject"
+    },
+    {
+      "from": "asignatura:lengua",
+      "to": "material:lengua:poesia-emociones",
+      "relation": "has_material"
+    },
+    {
+      "from": "asignatura:lengua",
+      "to": "diccionario:lengua:quijote",
+      "relation": "has_dictionary"
+    },
+    {
+      "from": "asignatura:lengua",
+      "to": "diccionario:lengua:vocabulario-poetico",
+      "relation": "has_dictionary"
+    },
+    {
+      "from": "asignatura:lengua",
+      "to": "taxonomia:metaforas",
+      "relation": "uses_taxonomy",
+      "role": "thematic",
+      "taxonomy_group": ""
+    },
+    {
+      "from": "asignatura:lengua",
+      "to": "taxonomia:quijote",
+      "relation": "uses_taxonomy",
+      "role": "class",
+      "taxonomy_group": "corpus"
+    },
+    {
+      "from": "centro:radio-micelio",
+      "to": "asignatura:micologia",
+      "relation": "has_subject"
+    },
+    {
+      "from": "asignatura:micologia",
+      "to": "material:micologia:intro-micologia",
+      "relation": "has_material"
+    },
+    {
+      "from": "asignatura:micologia",
+      "to": "diccionario:micologia:ontohongo",
+      "relation": "has_dictionary"
+    },
+    {
+      "from": "asignatura:micologia",
+      "to": "taxonomia:hongos",
+      "relation": "uses_taxonomy",
+      "role": "class",
+      "taxonomy_group": ""
+    },
+    {
+      "from": "centro:radio-micelio",
+      "to": "asignatura:musica",
+      "relation": "has_subject"
+    },
+    {
+      "from": "asignatura:musica",
+      "to": "diccionario:musica:vocabulario-musical",
+      "relation": "has_dictionary"
+    },
+    {
+      "from": "centro:radio-micelio",
+      "to": "asignatura:narrativa",
+      "relation": "has_subject"
+    },
+    {
+      "from": "asignatura:narrativa",
+      "to": "material:narrativa:intro-narrativa",
+      "relation": "has_material"
+    },
+    {
+      "from": "asignatura:narrativa",
+      "to": "diccionario:narrativa:ontonarrativa",
+      "relation": "has_dictionary"
+    },
+    {
+      "from": "asignatura:narrativa",
+      "to": "taxonomia:narrativa",
+      "relation": "uses_taxonomy",
+      "role": "class",
+      "taxonomy_group": "estructural"
+    },
+    {
+      "from": "asignatura:narrativa",
+      "to": "taxonomia:narrativa-arquetipico",
+      "relation": "uses_taxonomy",
+      "role": "class",
+      "taxonomy_group": "arquetipico"
+    },
+    {
+      "from": "asignatura:narrativa",
+      "to": "taxonomia:narrativa-tematico",
+      "relation": "uses_taxonomy",
+      "role": "class",
+      "taxonomy_group": "tematico"
+    },
+    {
+      "from": "asignatura:narrativa",
+      "to": "taxonomia:narrativa-simbolico",
+      "relation": "uses_taxonomy",
+      "role": "class",
+      "taxonomy_group": "simbolico"
+    },
+    {
+      "from": "centro:radio-micelio",
+      "to": "asignatura:neurociencia",
+      "relation": "has_subject"
+    },
+    {
+      "from": "asignatura:neurociencia",
+      "to": "material:neurociencia:intro-neuro",
+      "relation": "has_material"
+    },
+    {
+      "from": "asignatura:neurociencia",
+      "to": "diccionario:neurociencia:ontoneuro",
+      "relation": "has_dictionary"
+    },
+    {
+      "from": "asignatura:neurociencia",
+      "to": "taxonomia:neurociencia",
+      "relation": "uses_taxonomy",
+      "role": "class",
+      "taxonomy_group": ""
+    },
+    {
+      "from": "centro:radio-micelio",
+      "to": "asignatura:quimica",
+      "relation": "has_subject"
+    },
+    {
+      "from": "asignatura:quimica",
+      "to": "material:quimica:intro-quimica",
+      "relation": "has_material"
+    },
+    {
+      "from": "asignatura:quimica",
+      "to": "diccionario:quimica:ontoquim",
+      "relation": "has_dictionary"
+    },
+    {
+      "from": "asignatura:quimica",
+      "to": "taxonomia:quimica",
+      "relation": "uses_taxonomy",
+      "role": "class",
+      "taxonomy_group": ""
+    },
+    {
+      "from": "centro:radio-micelio",
+      "to": "taxonomia:ecologia",
+      "relation": "has_taxonomy"
+    },
+    {
+      "from": "centro:radio-micelio",
+      "to": "taxonomia:quijote",
+      "relation": "has_taxonomy"
+    },
+    {
+      "from": "diccionario:lengua:quijote",
+      "to": "concepto:daee93e5-6ae6-44f0-a805-85a344b43624",
+      "relation": "has_concept"
+    },
+    {
+      "from": "taxonomia:quijote",
+      "to": "concepto:daee93e5-6ae6-44f0-a805-85a344b43624",
+      "relation": "classifies"
+    },
+    {
+      "from": "diccionario:lengua:quijote",
+      "to": "concepto:a4aa9fd2-4b69-4553-b2ca-0ba3aa23fabd",
+      "relation": "has_concept"
+    },
+    {
+      "from": "taxonomia:quijote",
+      "to": "concepto:a4aa9fd2-4b69-4553-b2ca-0ba3aa23fabd",
+      "relation": "classifies"
+    },
+    {
+      "from": "diccionario:lengua:quijote",
+      "to": "concepto:d2702c7d-2a6a-4ecc-b98f-b3a60e43cb80",
+      "relation": "has_concept"
+    },
+    {
+      "from": "taxonomia:quijote",
+      "to": "concepto:d2702c7d-2a6a-4ecc-b98f-b3a60e43cb80",
+      "relation": "classifies"
+    },
+    {
+      "from": "centro:radio-micelio",
+      "to": "taxonomia:emociones",
+      "relation": "has_taxonomy"
+    },
+    {
+      "from": "diccionario:emociones:ontoemo",
+      "to": "concepto:bd38a46e-7fdf-4dc8-b1d2-a8de865f5890",
+      "relation": "has_concept"
+    },
+    {
+      "from": "taxonomia:emociones",
+      "to": "concepto:bd38a46e-7fdf-4dc8-b1d2-a8de865f5890",
+      "relation": "classifies"
+    },
+    {
+      "from": "diccionario:emociones:ontoemo",
+      "to": "concepto:c1ad752b-172c-41a1-94fe-584087919576",
+      "relation": "has_concept"
+    },
+    {
+      "from": "taxonomia:emociones",
+      "to": "concepto:c1ad752b-172c-41a1-94fe-584087919576",
+      "relation": "classifies"
+    },
+    {
+      "from": "diccionario:emociones:ontoemo",
+      "to": "concepto:c05f5a0d-42f6-40db-bb8c-03e6e7ff6900",
+      "relation": "has_concept"
+    },
+    {
+      "from": "taxonomia:emociones",
+      "to": "concepto:c05f5a0d-42f6-40db-bb8c-03e6e7ff6900",
+      "relation": "classifies"
+    },
+    {
+      "from": "diccionario:emociones:ontoemo",
+      "to": "concepto:be5f87c8-8be4-4fc0-8173-74009d31d215",
+      "relation": "has_concept"
+    },
+    {
+      "from": "taxonomia:emociones",
+      "to": "concepto:be5f87c8-8be4-4fc0-8173-74009d31d215",
+      "relation": "classifies"
+    },
+    {
+      "from": "diccionario:emociones:ontoemo",
+      "to": "concepto:7c5e29ef-e97d-4992-86ea-331a4b68716d",
+      "relation": "has_concept"
+    },
+    {
+      "from": "taxonomia:emociones",
+      "to": "concepto:7c5e29ef-e97d-4992-86ea-331a4b68716d",
+      "relation": "classifies"
+    },
+    {
+      "from": "diccionario:emociones:ontoemo",
+      "to": "concepto:62c8ff41-171f-4fd2-9e36-ef9e689f2e78",
+      "relation": "has_concept"
+    },
+    {
+      "from": "taxonomia:emociones",
+      "to": "concepto:62c8ff41-171f-4fd2-9e36-ef9e689f2e78",
+      "relation": "classifies"
+    },
+    {
+      "from": "diccionario:emociones:ontoemo",
+      "to": "concepto:c52414f8-19c3-4020-8fca-e36424a4415b",
+      "relation": "has_concept"
+    },
+    {
+      "from": "taxonomia:emociones",
+      "to": "concepto:c52414f8-19c3-4020-8fca-e36424a4415b",
+      "relation": "classifies"
+    },
+    {
+      "from": "diccionario:emociones:ontoemo",
+      "to": "concepto:ce2ce428-71ea-4914-9406-79bec9649702",
+      "relation": "has_concept"
+    },
+    {
+      "from": "taxonomia:emociones",
+      "to": "concepto:ce2ce428-71ea-4914-9406-79bec9649702",
+      "relation": "classifies"
+    },
+    {
+      "from": "diccionario:emociones:ontoemo",
+      "to": "concepto:db5b9658-db8f-4c82-9ecd-dbdb46d2fa10",
+      "relation": "has_concept"
+    },
+    {
+      "from": "taxonomia:emociones",
+      "to": "concepto:db5b9658-db8f-4c82-9ecd-dbdb46d2fa10",
+      "relation": "classifies"
+    },
+    {
+      "from": "diccionario:emociones:ontoemo",
+      "to": "concepto:87190a59-9e40-460f-b213-7e42cf0848b5",
+      "relation": "has_concept"
+    },
+    {
+      "from": "taxonomia:emociones",
+      "to": "concepto:87190a59-9e40-460f-b213-7e42cf0848b5",
+      "relation": "classifies"
+    },
+    {
+      "from": "diccionario:emociones:ontoemo",
+      "to": "concepto:288b189b-34bf-4ff0-9c39-a3a97739190e",
+      "relation": "has_concept"
+    },
+    {
+      "from": "taxonomia:emociones",
+      "to": "concepto:288b189b-34bf-4ff0-9c39-a3a97739190e",
+      "relation": "classifies"
+    },
+    {
+      "from": "diccionario:emociones:ontoemo",
+      "to": "concepto:cb807377-90ad-445f-a13c-3e957563ea7d",
+      "relation": "has_concept"
+    },
+    {
+      "from": "taxonomia:emociones",
+      "to": "concepto:cb807377-90ad-445f-a13c-3e957563ea7d",
+      "relation": "classifies"
+    },
+    {
+      "from": "diccionario:emociones:ontoemo",
+      "to": "concepto:d3d33011-c675-4129-834c-9fe1e93cdf4d",
+      "relation": "has_concept"
+    },
+    {
+      "from": "taxonomia:emociones",
+      "to": "concepto:d3d33011-c675-4129-834c-9fe1e93cdf4d",
+      "relation": "classifies"
+    },
+    {
+      "from": "diccionario:emociones:ontoemo",
+      "to": "concepto:2a4badc1-d8e2-41fa-9c8c-546e61379634",
+      "relation": "has_concept"
+    },
+    {
+      "from": "taxonomia:emociones",
+      "to": "concepto:2a4badc1-d8e2-41fa-9c8c-546e61379634",
+      "relation": "classifies"
+    },
+    {
+      "from": "diccionario:emociones:ontoemo",
+      "to": "concepto:25cb296a-79da-407b-bd89-6a495d00819b",
+      "relation": "has_concept"
+    },
+    {
+      "from": "taxonomia:emociones",
+      "to": "concepto:25cb296a-79da-407b-bd89-6a495d00819b",
+      "relation": "classifies"
+    },
+    {
+      "from": "diccionario:emociones:ontoemo",
+      "to": "concepto:8d532291-83e0-4186-9378-f8f7403085b8",
+      "relation": "has_concept"
+    },
+    {
+      "from": "taxonomia:emociones",
+      "to": "concepto:8d532291-83e0-4186-9378-f8f7403085b8",
+      "relation": "classifies"
+    },
+    {
+      "from": "diccionario:emociones:ontoemo",
+      "to": "concepto:8477a150-5141-41bb-9bdf-d8b71d262688",
+      "relation": "has_concept"
+    },
+    {
+      "from": "taxonomia:emociones",
+      "to": "concepto:8477a150-5141-41bb-9bdf-d8b71d262688",
+      "relation": "classifies"
+    },
+    {
+      "from": "diccionario:emociones:ontoemo",
+      "to": "concepto:18d68a43-0d27-47c5-8ffc-692543b1f6aa",
+      "relation": "has_concept"
+    },
+    {
+      "from": "taxonomia:emociones",
+      "to": "concepto:18d68a43-0d27-47c5-8ffc-692543b1f6aa",
+      "relation": "classifies"
+    },
+    {
+      "from": "diccionario:emociones:ontoemo",
+      "to": "concepto:f1ddbe6d-8f54-48c6-b104-00e7680c159d",
+      "relation": "has_concept"
+    },
+    {
+      "from": "taxonomia:emociones",
+      "to": "concepto:f1ddbe6d-8f54-48c6-b104-00e7680c159d",
+      "relation": "classifies"
+    },
+    {
+      "from": "diccionario:emociones:ontoemo",
+      "to": "concepto:da458e33-f25c-4918-9fbf-da518aa10e28",
+      "relation": "has_concept"
+    },
+    {
+      "from": "taxonomia:emociones",
+      "to": "concepto:da458e33-f25c-4918-9fbf-da518aa10e28",
+      "relation": "classifies"
+    },
+    {
+      "from": "diccionario:emociones:ontoemo",
+      "to": "concepto:f2eedc01-833b-4f0e-a652-5c2be7d2138b",
+      "relation": "has_concept"
+    },
+    {
+      "from": "taxonomia:emociones",
+      "to": "concepto:f2eedc01-833b-4f0e-a652-5c2be7d2138b",
+      "relation": "classifies"
+    },
+    {
+      "from": "diccionario:emociones:ontoemo",
+      "to": "concepto:3f4fa5a0-8847-4af6-a2ed-da5701e39abb",
+      "relation": "has_concept"
+    },
+    {
+      "from": "taxonomia:emociones",
+      "to": "concepto:3f4fa5a0-8847-4af6-a2ed-da5701e39abb",
+      "relation": "classifies"
+    },
+    {
+      "from": "diccionario:emociones:ontoemo",
+      "to": "concepto:bef99a98-0f1f-4d94-a3e6-54de1456c4e8",
+      "relation": "has_concept"
+    },
+    {
+      "from": "taxonomia:emociones",
+      "to": "concepto:bef99a98-0f1f-4d94-a3e6-54de1456c4e8",
+      "relation": "classifies"
+    },
+    {
+      "from": "diccionario:emociones:ontoemo",
+      "to": "concepto:d71627ec-c7e1-43ff-a523-51eb0a45a5cc",
+      "relation": "has_concept"
+    },
+    {
+      "from": "taxonomia:emociones",
+      "to": "concepto:d71627ec-c7e1-43ff-a523-51eb0a45a5cc",
+      "relation": "classifies"
+    },
+    {
+      "from": "diccionario:emociones:ontoemo",
+      "to": "concepto:74ea59b9-1f2c-4998-9e22-795c41036323",
+      "relation": "has_concept"
+    },
+    {
+      "from": "taxonomia:emociones",
+      "to": "concepto:74ea59b9-1f2c-4998-9e22-795c41036323",
+      "relation": "classifies"
+    },
+    {
+      "from": "diccionario:emociones:ontoemo",
+      "to": "concepto:18648da5-f184-4f4f-880d-9371c613d653",
+      "relation": "has_concept"
+    },
+    {
+      "from": "taxonomia:emociones",
+      "to": "concepto:18648da5-f184-4f4f-880d-9371c613d653",
+      "relation": "classifies"
+    },
+    {
+      "from": "diccionario:emociones:ontoemo",
+      "to": "concepto:61078839-6070-4229-a6bd-ec2c6f60a385",
+      "relation": "has_concept"
+    },
+    {
+      "from": "taxonomia:emociones",
+      "to": "concepto:61078839-6070-4229-a6bd-ec2c6f60a385",
+      "relation": "classifies"
+    },
+    {
+      "from": "centro:radio-micelio",
+      "to": "taxonomia:hongos",
+      "relation": "has_taxonomy"
+    },
+    {
+      "from": "diccionario:micologia:ontohongo",
+      "to": "concepto:e8d514b0-b32e-41ca-a83e-3b5b00ddd8b6",
+      "relation": "has_concept"
+    },
+    {
+      "from": "taxonomia:hongos",
+      "to": "concepto:e8d514b0-b32e-41ca-a83e-3b5b00ddd8b6",
+      "relation": "classifies"
+    },
+    {
+      "from": "diccionario:micologia:ontohongo",
+      "to": "concepto:7605edd0-cbe2-4362-8342-15d8e4ba7548",
+      "relation": "has_concept"
+    },
+    {
+      "from": "taxonomia:hongos",
+      "to": "concepto:7605edd0-cbe2-4362-8342-15d8e4ba7548",
+      "relation": "classifies"
+    },
+    {
+      "from": "diccionario:micologia:ontohongo",
+      "to": "concepto:075d5a4d-569b-4e60-926d-59a65d07986c",
+      "relation": "has_concept"
+    },
+    {
+      "from": "taxonomia:hongos",
+      "to": "concepto:075d5a4d-569b-4e60-926d-59a65d07986c",
+      "relation": "classifies"
+    },
+    {
+      "from": "diccionario:micologia:ontohongo",
+      "to": "concepto:954b703a-1286-4db7-a7c3-7f2dee0f07c9",
+      "relation": "has_concept"
+    },
+    {
+      "from": "taxonomia:hongos",
+      "to": "concepto:954b703a-1286-4db7-a7c3-7f2dee0f07c9",
+      "relation": "classifies"
+    },
+    {
+      "from": "diccionario:micologia:ontohongo",
+      "to": "concepto:9ae261aa-97f0-4ef4-9adf-419ffe1050ed",
+      "relation": "has_concept"
+    },
+    {
+      "from": "taxonomia:hongos",
+      "to": "concepto:9ae261aa-97f0-4ef4-9adf-419ffe1050ed",
+      "relation": "classifies"
+    },
+    {
+      "from": "diccionario:micologia:ontohongo",
+      "to": "concepto:8f648a33-92c0-457b-acc7-f077477a5aee",
+      "relation": "has_concept"
+    },
+    {
+      "from": "taxonomia:hongos",
+      "to": "concepto:8f648a33-92c0-457b-acc7-f077477a5aee",
+      "relation": "classifies"
+    },
+    {
+      "from": "diccionario:micologia:ontohongo",
+      "to": "concepto:b40d90cf-1be2-49b2-a0b8-d1916ac03e35",
+      "relation": "has_concept"
+    },
+    {
+      "from": "taxonomia:hongos",
+      "to": "concepto:b40d90cf-1be2-49b2-a0b8-d1916ac03e35",
+      "relation": "classifies"
+    },
+    {
+      "from": "diccionario:micologia:ontohongo",
+      "to": "concepto:5cf452c6-6041-470e-bf96-8bb067697e90",
+      "relation": "has_concept"
+    },
+    {
+      "from": "taxonomia:hongos",
+      "to": "concepto:5cf452c6-6041-470e-bf96-8bb067697e90",
+      "relation": "classifies"
+    },
+    {
+      "from": "diccionario:micologia:ontohongo",
+      "to": "concepto:a50e2f1e-0012-4d16-8e71-ed1c5bbfc71d",
+      "relation": "has_concept"
+    },
+    {
+      "from": "taxonomia:hongos",
+      "to": "concepto:a50e2f1e-0012-4d16-8e71-ed1c5bbfc71d",
+      "relation": "classifies"
+    },
+    {
+      "from": "diccionario:micologia:ontohongo",
+      "to": "concepto:8bfc813f-3853-410a-a86e-1eacd5ae36b8",
+      "relation": "has_concept"
+    },
+    {
+      "from": "taxonomia:hongos",
+      "to": "concepto:8bfc813f-3853-410a-a86e-1eacd5ae36b8",
+      "relation": "classifies"
+    },
+    {
+      "from": "diccionario:micologia:ontohongo",
+      "to": "concepto:cfb15e64-fa3d-411e-b009-43a50fb7097a",
+      "relation": "has_concept"
+    },
+    {
+      "from": "taxonomia:hongos",
+      "to": "concepto:cfb15e64-fa3d-411e-b009-43a50fb7097a",
+      "relation": "classifies"
+    },
+    {
+      "from": "diccionario:micologia:ontohongo",
+      "to": "concepto:af88c2f4-1598-4694-bf2d-7fe099eba787",
+      "relation": "has_concept"
+    },
+    {
+      "from": "taxonomia:hongos",
+      "to": "concepto:af88c2f4-1598-4694-bf2d-7fe099eba787",
+      "relation": "classifies"
+    },
+    {
+      "from": "diccionario:micologia:ontohongo",
+      "to": "concepto:e71b6b0c-07ef-4fc4-9c61-21e163346187",
+      "relation": "has_concept"
+    },
+    {
+      "from": "taxonomia:hongos",
+      "to": "concepto:e71b6b0c-07ef-4fc4-9c61-21e163346187",
+      "relation": "classifies"
+    },
+    {
+      "from": "diccionario:micologia:ontohongo",
+      "to": "concepto:f2c68000-f841-4329-bca5-a143995b900c",
+      "relation": "has_concept"
+    },
+    {
+      "from": "taxonomia:hongos",
+      "to": "concepto:f2c68000-f841-4329-bca5-a143995b900c",
+      "relation": "classifies"
+    },
+    {
+      "from": "diccionario:micologia:ontohongo",
+      "to": "concepto:a0ab1c4e-4acc-4c7b-b04a-e284d409789d",
+      "relation": "has_concept"
+    },
+    {
+      "from": "taxonomia:hongos",
+      "to": "concepto:a0ab1c4e-4acc-4c7b-b04a-e284d409789d",
+      "relation": "classifies"
+    },
+    {
+      "from": "diccionario:micologia:ontohongo",
+      "to": "concepto:02b9f16a-e0ca-4723-839f-83f604ae95d7",
+      "relation": "has_concept"
+    },
+    {
+      "from": "taxonomia:hongos",
+      "to": "concepto:02b9f16a-e0ca-4723-839f-83f604ae95d7",
+      "relation": "classifies"
+    },
+    {
+      "from": "diccionario:micologia:ontohongo",
+      "to": "concepto:b50b2546-edd9-42ab-8c88-acc423816c2d",
+      "relation": "has_concept"
+    },
+    {
+      "from": "taxonomia:hongos",
+      "to": "concepto:b50b2546-edd9-42ab-8c88-acc423816c2d",
+      "relation": "classifies"
+    },
+    {
+      "from": "diccionario:micologia:ontohongo",
+      "to": "concepto:92fd4754-b695-48b4-8b47-8bce9b42d39e",
+      "relation": "has_concept"
+    },
+    {
+      "from": "taxonomia:hongos",
+      "to": "concepto:92fd4754-b695-48b4-8b47-8bce9b42d39e",
+      "relation": "classifies"
+    },
+    {
+      "from": "diccionario:micologia:ontohongo",
+      "to": "concepto:d228383a-3244-40f7-bf23-c96d1771139e",
+      "relation": "has_concept"
+    },
+    {
+      "from": "taxonomia:hongos",
+      "to": "concepto:d228383a-3244-40f7-bf23-c96d1771139e",
+      "relation": "classifies"
+    },
+    {
+      "from": "diccionario:micologia:ontohongo",
+      "to": "concepto:abb98c36-8d0f-469c-8789-14b530234d26",
+      "relation": "has_concept"
+    },
+    {
+      "from": "taxonomia:hongos",
+      "to": "concepto:abb98c36-8d0f-469c-8789-14b530234d26",
+      "relation": "classifies"
+    },
+    {
+      "from": "diccionario:micologia:ontohongo",
+      "to": "concepto:01721074-deaa-476d-9ae9-bff1d606db6b",
+      "relation": "has_concept"
+    },
+    {
+      "from": "taxonomia:hongos",
+      "to": "concepto:01721074-deaa-476d-9ae9-bff1d606db6b",
+      "relation": "classifies"
+    },
+    {
+      "from": "diccionario:micologia:ontohongo",
+      "to": "concepto:bd4c1906-42f3-43ec-99a4-86fafcd264b8",
+      "relation": "has_concept"
+    },
+    {
+      "from": "taxonomia:hongos",
+      "to": "concepto:bd4c1906-42f3-43ec-99a4-86fafcd264b8",
+      "relation": "classifies"
+    },
+    {
+      "from": "diccionario:micologia:ontohongo",
+      "to": "concepto:ba036efd-4ffb-4c78-b6bd-25b25dac9f77",
+      "relation": "has_concept"
+    },
+    {
+      "from": "taxonomia:hongos",
+      "to": "concepto:ba036efd-4ffb-4c78-b6bd-25b25dac9f77",
+      "relation": "classifies"
+    },
+    {
+      "from": "diccionario:micologia:ontohongo",
+      "to": "concepto:754499ce-526c-4ced-84e0-159371fa7e5f",
+      "relation": "has_concept"
+    },
+    {
+      "from": "taxonomia:hongos",
+      "to": "concepto:754499ce-526c-4ced-84e0-159371fa7e5f",
+      "relation": "classifies"
+    },
+    {
+      "from": "diccionario:micologia:ontohongo",
+      "to": "concepto:3ed9a31f-594f-4674-b93b-4bb114ca9b92",
+      "relation": "has_concept"
+    },
+    {
+      "from": "taxonomia:hongos",
+      "to": "concepto:3ed9a31f-594f-4674-b93b-4bb114ca9b92",
+      "relation": "classifies"
+    },
+    {
+      "from": "diccionario:micologia:ontohongo",
+      "to": "concepto:2323c526-703a-448d-8fb9-41a115a3d03a",
+      "relation": "has_concept"
+    },
+    {
+      "from": "taxonomia:hongos",
+      "to": "concepto:2323c526-703a-448d-8fb9-41a115a3d03a",
+      "relation": "classifies"
+    },
+    {
+      "from": "diccionario:micologia:ontohongo",
+      "to": "concepto:9c6b497f-805c-4dd5-9f09-9845b4be41ad",
+      "relation": "has_concept"
+    },
+    {
+      "from": "taxonomia:hongos",
+      "to": "concepto:9c6b497f-805c-4dd5-9f09-9845b4be41ad",
+      "relation": "classifies"
+    },
+    {
+      "from": "diccionario:micologia:ontohongo",
+      "to": "concepto:3dd598c9-dd5f-4ac1-99d2-3a3a74869a91",
+      "relation": "has_concept"
+    },
+    {
+      "from": "taxonomia:hongos",
+      "to": "concepto:3dd598c9-dd5f-4ac1-99d2-3a3a74869a91",
+      "relation": "classifies"
+    },
+    {
+      "from": "diccionario:micologia:ontohongo",
+      "to": "concepto:b93ea054-d8b3-4e03-8bae-cb3f29272f95",
+      "relation": "has_concept"
+    },
+    {
+      "from": "taxonomia:hongos",
+      "to": "concepto:b93ea054-d8b3-4e03-8bae-cb3f29272f95",
+      "relation": "classifies"
+    },
+    {
+      "from": "centro:radio-micelio",
+      "to": "taxonomia:lugares",
+      "relation": "has_taxonomy"
+    },
+    {
+      "from": "centro:radio-micelio",
+      "to": "taxonomia:metaforas",
+      "relation": "has_taxonomy"
+    },
+    {
+      "from": "centro:radio-micelio",
+      "to": "taxonomia:narrativa",
+      "relation": "has_taxonomy"
+    },
+    {
+      "from": "diccionario:narrativa:ontonarrativa",
+      "to": "concepto:98793491-4e68-40a6-9343-c30af3ff27ff",
+      "relation": "has_concept"
+    },
+    {
+      "from": "taxonomia:narrativa",
+      "to": "concepto:98793491-4e68-40a6-9343-c30af3ff27ff",
+      "relation": "classifies"
+    },
+    {
+      "from": "diccionario:narrativa:ontonarrativa",
+      "to": "concepto:d1623417-2ea4-414e-bef0-5cb73f00587e",
+      "relation": "has_concept"
+    },
+    {
+      "from": "taxonomia:narrativa",
+      "to": "concepto:d1623417-2ea4-414e-bef0-5cb73f00587e",
+      "relation": "classifies"
+    },
+    {
+      "from": "diccionario:narrativa:ontonarrativa",
+      "to": "concepto:c35d189c-515b-46c9-ade6-29f0d66cd989",
+      "relation": "has_concept"
+    },
+    {
+      "from": "taxonomia:narrativa",
+      "to": "concepto:c35d189c-515b-46c9-ade6-29f0d66cd989",
+      "relation": "classifies"
+    },
+    {
+      "from": "diccionario:narrativa:ontonarrativa",
+      "to": "concepto:2b3da8ea-a8c0-4259-982e-6bf4b1d0ef31",
+      "relation": "has_concept"
+    },
+    {
+      "from": "taxonomia:narrativa",
+      "to": "concepto:2b3da8ea-a8c0-4259-982e-6bf4b1d0ef31",
+      "relation": "classifies"
+    },
+    {
+      "from": "diccionario:narrativa:ontonarrativa",
+      "to": "concepto:f9ee02a4-4bcd-4454-9def-36b3da2345f4",
+      "relation": "has_concept"
+    },
+    {
+      "from": "taxonomia:narrativa",
+      "to": "concepto:f9ee02a4-4bcd-4454-9def-36b3da2345f4",
+      "relation": "classifies"
+    },
+    {
+      "from": "diccionario:narrativa:ontonarrativa",
+      "to": "concepto:424ee7d9-6579-42be-8177-40f9570e48c0",
+      "relation": "has_concept"
+    },
+    {
+      "from": "taxonomia:narrativa",
+      "to": "concepto:424ee7d9-6579-42be-8177-40f9570e48c0",
+      "relation": "classifies"
+    },
+    {
+      "from": "diccionario:narrativa:ontonarrativa",
+      "to": "concepto:c1111623-8392-48a4-8426-f3b714f4a2b6",
+      "relation": "has_concept"
+    },
+    {
+      "from": "taxonomia:narrativa",
+      "to": "concepto:c1111623-8392-48a4-8426-f3b714f4a2b6",
+      "relation": "classifies"
+    },
+    {
+      "from": "diccionario:narrativa:ontonarrativa",
+      "to": "concepto:528c8ae7-c8b3-4671-8ada-aca7aab89f88",
+      "relation": "has_concept"
+    },
+    {
+      "from": "taxonomia:narrativa",
+      "to": "concepto:528c8ae7-c8b3-4671-8ada-aca7aab89f88",
+      "relation": "classifies"
+    },
+    {
+      "from": "diccionario:narrativa:ontonarrativa",
+      "to": "concepto:e0574823-7f78-4998-bd92-1d59b1abf656",
+      "relation": "has_concept"
+    },
+    {
+      "from": "taxonomia:narrativa",
+      "to": "concepto:e0574823-7f78-4998-bd92-1d59b1abf656",
+      "relation": "classifies"
+    },
+    {
+      "from": "diccionario:narrativa:ontonarrativa",
+      "to": "concepto:0749b554-896d-432b-a21d-743eb744f2d2",
+      "relation": "has_concept"
+    },
+    {
+      "from": "taxonomia:narrativa",
+      "to": "concepto:0749b554-896d-432b-a21d-743eb744f2d2",
+      "relation": "classifies"
+    },
+    {
+      "from": "centro:radio-micelio",
+      "to": "taxonomia:narrativa-arquetipico",
+      "relation": "has_taxonomy"
+    },
+    {
+      "from": "diccionario:narrativa:ontonarrativa",
+      "to": "concepto:ada221b2-1ac5-4564-8e58-452b78added2",
+      "relation": "has_concept"
+    },
+    {
+      "from": "taxonomia:narrativa-arquetipico",
+      "to": "concepto:ada221b2-1ac5-4564-8e58-452b78added2",
+      "relation": "classifies"
+    },
+    {
+      "from": "diccionario:narrativa:ontonarrativa",
+      "to": "concepto:d1934c3c-9433-4029-ac10-e1aee7c680cb",
+      "relation": "has_concept"
+    },
+    {
+      "from": "taxonomia:narrativa-arquetipico",
+      "to": "concepto:d1934c3c-9433-4029-ac10-e1aee7c680cb",
+      "relation": "classifies"
+    },
+    {
+      "from": "diccionario:narrativa:ontonarrativa",
+      "to": "concepto:c97d3867-d95d-4a66-a6f5-e4c4ea7205a0",
+      "relation": "has_concept"
+    },
+    {
+      "from": "taxonomia:narrativa-arquetipico",
+      "to": "concepto:c97d3867-d95d-4a66-a6f5-e4c4ea7205a0",
+      "relation": "classifies"
+    },
+    {
+      "from": "diccionario:narrativa:ontonarrativa",
+      "to": "concepto:ad00b8eb-41a0-4222-bc7c-a02f123b622e",
+      "relation": "has_concept"
+    },
+    {
+      "from": "taxonomia:narrativa-arquetipico",
+      "to": "concepto:ad00b8eb-41a0-4222-bc7c-a02f123b622e",
+      "relation": "classifies"
+    },
+    {
+      "from": "diccionario:narrativa:ontonarrativa",
+      "to": "concepto:1077f72a-1bb1-499c-9f61-e7df4b358690",
+      "relation": "has_concept"
+    },
+    {
+      "from": "taxonomia:narrativa-arquetipico",
+      "to": "concepto:1077f72a-1bb1-499c-9f61-e7df4b358690",
+      "relation": "classifies"
+    },
+    {
+      "from": "diccionario:narrativa:ontonarrativa",
+      "to": "concepto:5e5c1c85-371e-4d8b-9f66-6145123fdbba",
+      "relation": "has_concept"
+    },
+    {
+      "from": "taxonomia:narrativa-arquetipico",
+      "to": "concepto:5e5c1c85-371e-4d8b-9f66-6145123fdbba",
+      "relation": "classifies"
+    },
+    {
+      "from": "diccionario:narrativa:ontonarrativa",
+      "to": "concepto:57cffbea-6eb8-4d04-ae16-470d9d2fb51d",
+      "relation": "has_concept"
+    },
+    {
+      "from": "taxonomia:narrativa-arquetipico",
+      "to": "concepto:57cffbea-6eb8-4d04-ae16-470d9d2fb51d",
+      "relation": "classifies"
+    },
+    {
+      "from": "centro:radio-micelio",
+      "to": "taxonomia:narrativa-tematico",
+      "relation": "has_taxonomy"
+    },
+    {
+      "from": "diccionario:narrativa:ontonarrativa",
+      "to": "concepto:343ade09-213e-49df-aa5c-828f7a7e1a07",
+      "relation": "has_concept"
+    },
+    {
+      "from": "taxonomia:narrativa-tematico",
+      "to": "concepto:343ade09-213e-49df-aa5c-828f7a7e1a07",
+      "relation": "classifies"
+    },
+    {
+      "from": "diccionario:narrativa:ontonarrativa",
+      "to": "concepto:c5696875-7cf0-4d13-bc1a-c3d49ea18fe6",
+      "relation": "has_concept"
+    },
+    {
+      "from": "taxonomia:narrativa-tematico",
+      "to": "concepto:c5696875-7cf0-4d13-bc1a-c3d49ea18fe6",
+      "relation": "classifies"
+    },
+    {
+      "from": "diccionario:narrativa:ontonarrativa",
+      "to": "concepto:1c9d7603-1a09-42af-b5b4-ddb1394a82f4",
+      "relation": "has_concept"
+    },
+    {
+      "from": "taxonomia:narrativa-tematico",
+      "to": "concepto:1c9d7603-1a09-42af-b5b4-ddb1394a82f4",
+      "relation": "classifies"
+    },
+    {
+      "from": "diccionario:narrativa:ontonarrativa",
+      "to": "concepto:3f93e161-b615-4523-b6df-8189b72b2104",
+      "relation": "has_concept"
+    },
+    {
+      "from": "taxonomia:narrativa-tematico",
+      "to": "concepto:3f93e161-b615-4523-b6df-8189b72b2104",
+      "relation": "classifies"
+    },
+    {
+      "from": "diccionario:narrativa:ontonarrativa",
+      "to": "concepto:2e92d1e5-216a-433a-9b12-c51199bd6976",
+      "relation": "has_concept"
+    },
+    {
+      "from": "taxonomia:narrativa-tematico",
+      "to": "concepto:2e92d1e5-216a-433a-9b12-c51199bd6976",
+      "relation": "classifies"
+    },
+    {
+      "from": "diccionario:narrativa:ontonarrativa",
+      "to": "concepto:7ad9559f-dce3-45ce-a26c-b84719aaf71d",
+      "relation": "has_concept"
+    },
+    {
+      "from": "taxonomia:narrativa-tematico",
+      "to": "concepto:7ad9559f-dce3-45ce-a26c-b84719aaf71d",
+      "relation": "classifies"
+    },
+    {
+      "from": "diccionario:narrativa:ontonarrativa",
+      "to": "concepto:5f1516e4-2275-4a16-9b4c-74b88f14aa95",
+      "relation": "has_concept"
+    },
+    {
+      "from": "taxonomia:narrativa-tematico",
+      "to": "concepto:5f1516e4-2275-4a16-9b4c-74b88f14aa95",
+      "relation": "classifies"
+    },
+    {
+      "from": "diccionario:narrativa:ontonarrativa",
+      "to": "concepto:b11e14e6-7acf-4279-ad48-4aec85f04a61",
+      "relation": "has_concept"
+    },
+    {
+      "from": "taxonomia:narrativa-tematico",
+      "to": "concepto:b11e14e6-7acf-4279-ad48-4aec85f04a61",
+      "relation": "classifies"
+    },
+    {
+      "from": "centro:radio-micelio",
+      "to": "taxonomia:narrativa-simbolico",
+      "relation": "has_taxonomy"
+    },
+    {
+      "from": "diccionario:narrativa:ontonarrativa",
+      "to": "concepto:cb098c5f-7776-41cf-97e0-9451f79e3bad",
+      "relation": "has_concept"
+    },
+    {
+      "from": "taxonomia:narrativa-simbolico",
+      "to": "concepto:cb098c5f-7776-41cf-97e0-9451f79e3bad",
+      "relation": "classifies"
+    },
+    {
+      "from": "diccionario:narrativa:ontonarrativa",
+      "to": "concepto:8e2a0a63-9e5c-4c9b-9365-d1637777557d",
+      "relation": "has_concept"
+    },
+    {
+      "from": "taxonomia:narrativa-simbolico",
+      "to": "concepto:8e2a0a63-9e5c-4c9b-9365-d1637777557d",
+      "relation": "classifies"
+    },
+    {
+      "from": "diccionario:narrativa:ontonarrativa",
+      "to": "concepto:a9e2d0d2-4297-42a0-a888-c0ed6cbc90f0",
+      "relation": "has_concept"
+    },
+    {
+      "from": "taxonomia:narrativa-simbolico",
+      "to": "concepto:a9e2d0d2-4297-42a0-a888-c0ed6cbc90f0",
+      "relation": "classifies"
+    },
+    {
+      "from": "diccionario:narrativa:ontonarrativa",
+      "to": "concepto:81f3ca94-85bc-4518-8890-ad51e27a397b",
+      "relation": "has_concept"
+    },
+    {
+      "from": "taxonomia:narrativa-simbolico",
+      "to": "concepto:81f3ca94-85bc-4518-8890-ad51e27a397b",
+      "relation": "classifies"
+    },
+    {
+      "from": "centro:radio-micelio",
+      "to": "taxonomia:neurociencia",
+      "relation": "has_taxonomy"
+    },
+    {
+      "from": "diccionario:neurociencia:ontoneuro",
+      "to": "concepto:a8e33395-39ff-4aca-b53f-4d245d52bb27",
+      "relation": "has_concept"
+    },
+    {
+      "from": "taxonomia:neurociencia",
+      "to": "concepto:a8e33395-39ff-4aca-b53f-4d245d52bb27",
+      "relation": "classifies"
+    },
+    {
+      "from": "diccionario:neurociencia:ontoneuro",
+      "to": "concepto:5377e799-c0c3-466c-b9a8-27c964051a91",
+      "relation": "has_concept"
+    },
+    {
+      "from": "taxonomia:neurociencia",
+      "to": "concepto:5377e799-c0c3-466c-b9a8-27c964051a91",
+      "relation": "classifies"
+    },
+    {
+      "from": "diccionario:neurociencia:ontoneuro",
+      "to": "concepto:e5663916-5437-44a3-bce8-fc352e085b1f",
+      "relation": "has_concept"
+    },
+    {
+      "from": "taxonomia:neurociencia",
+      "to": "concepto:e5663916-5437-44a3-bce8-fc352e085b1f",
+      "relation": "classifies"
+    },
+    {
+      "from": "diccionario:neurociencia:ontoneuro",
+      "to": "concepto:dcf57752-8f2a-4cd8-bfc8-a48d935cedc5",
+      "relation": "has_concept"
+    },
+    {
+      "from": "taxonomia:neurociencia",
+      "to": "concepto:dcf57752-8f2a-4cd8-bfc8-a48d935cedc5",
+      "relation": "classifies"
+    },
+    {
+      "from": "diccionario:neurociencia:ontoneuro",
+      "to": "concepto:65ca9e4b-9ed4-487d-ad67-152807d3f499",
+      "relation": "has_concept"
+    },
+    {
+      "from": "taxonomia:neurociencia",
+      "to": "concepto:65ca9e4b-9ed4-487d-ad67-152807d3f499",
+      "relation": "classifies"
+    },
+    {
+      "from": "diccionario:neurociencia:ontoneuro",
+      "to": "concepto:a44c89ae-a777-42ed-95c6-0c1885b0e780",
+      "relation": "has_concept"
+    },
+    {
+      "from": "taxonomia:neurociencia",
+      "to": "concepto:a44c89ae-a777-42ed-95c6-0c1885b0e780",
+      "relation": "classifies"
+    },
+    {
+      "from": "diccionario:neurociencia:ontoneuro",
+      "to": "concepto:e6664e91-fc3d-4cfa-ad09-43bbd943af7c",
+      "relation": "has_concept"
+    },
+    {
+      "from": "taxonomia:neurociencia",
+      "to": "concepto:e6664e91-fc3d-4cfa-ad09-43bbd943af7c",
+      "relation": "classifies"
+    },
+    {
+      "from": "diccionario:neurociencia:ontoneuro",
+      "to": "concepto:263c28d5-5857-4e91-a9b4-2fa7b05b2028",
+      "relation": "has_concept"
+    },
+    {
+      "from": "taxonomia:neurociencia",
+      "to": "concepto:263c28d5-5857-4e91-a9b4-2fa7b05b2028",
+      "relation": "classifies"
+    },
+    {
+      "from": "diccionario:neurociencia:ontoneuro",
+      "to": "concepto:8c59a10a-d327-43ed-a99d-64029dbfe371",
+      "relation": "has_concept"
+    },
+    {
+      "from": "taxonomia:neurociencia",
+      "to": "concepto:8c59a10a-d327-43ed-a99d-64029dbfe371",
+      "relation": "classifies"
+    },
+    {
+      "from": "diccionario:neurociencia:ontoneuro",
+      "to": "concepto:077b4ead-2b9d-4448-9204-3f147540f8f9",
+      "relation": "has_concept"
+    },
+    {
+      "from": "taxonomia:neurociencia",
+      "to": "concepto:077b4ead-2b9d-4448-9204-3f147540f8f9",
+      "relation": "classifies"
+    },
+    {
+      "from": "diccionario:neurociencia:ontoneuro",
+      "to": "concepto:f383c437-529b-4174-847a-d3c2ece2d316",
+      "relation": "has_concept"
+    },
+    {
+      "from": "taxonomia:neurociencia",
+      "to": "concepto:f383c437-529b-4174-847a-d3c2ece2d316",
+      "relation": "classifies"
+    },
+    {
+      "from": "diccionario:neurociencia:ontoneuro",
+      "to": "concepto:6006200e-7524-44ef-a902-014d855e66db",
+      "relation": "has_concept"
+    },
+    {
+      "from": "taxonomia:neurociencia",
+      "to": "concepto:6006200e-7524-44ef-a902-014d855e66db",
+      "relation": "classifies"
+    },
+    {
+      "from": "diccionario:neurociencia:ontoneuro",
+      "to": "concepto:3dd5f2b0-7d3d-458c-b1b6-20a269b55aa2",
+      "relation": "has_concept"
+    },
+    {
+      "from": "taxonomia:neurociencia",
+      "to": "concepto:3dd5f2b0-7d3d-458c-b1b6-20a269b55aa2",
+      "relation": "classifies"
+    },
+    {
+      "from": "diccionario:neurociencia:ontoneuro",
+      "to": "concepto:ed27a37c-90e6-434a-9822-8d6d04a64739",
+      "relation": "has_concept"
+    },
+    {
+      "from": "taxonomia:neurociencia",
+      "to": "concepto:ed27a37c-90e6-434a-9822-8d6d04a64739",
+      "relation": "classifies"
+    },
+    {
+      "from": "diccionario:neurociencia:ontoneuro",
+      "to": "concepto:aec021a8-c26c-46db-a64c-393679c5e8a4",
+      "relation": "has_concept"
+    },
+    {
+      "from": "taxonomia:neurociencia",
+      "to": "concepto:aec021a8-c26c-46db-a64c-393679c5e8a4",
+      "relation": "classifies"
+    },
+    {
+      "from": "diccionario:neurociencia:ontoneuro",
+      "to": "concepto:aed2dfec-eb80-427f-9494-34d7d15fba34",
+      "relation": "has_concept"
+    },
+    {
+      "from": "taxonomia:neurociencia",
+      "to": "concepto:aed2dfec-eb80-427f-9494-34d7d15fba34",
+      "relation": "classifies"
+    },
+    {
+      "from": "diccionario:neurociencia:ontoneuro",
+      "to": "concepto:8b0673ab-fe84-44eb-9837-acf25b762244",
+      "relation": "has_concept"
+    },
+    {
+      "from": "taxonomia:neurociencia",
+      "to": "concepto:8b0673ab-fe84-44eb-9837-acf25b762244",
+      "relation": "classifies"
+    },
+    {
+      "from": "diccionario:neurociencia:ontoneuro",
+      "to": "concepto:d8ca371c-8d02-46f7-91b4-0b24397eb0e9",
+      "relation": "has_concept"
+    },
+    {
+      "from": "taxonomia:neurociencia",
+      "to": "concepto:d8ca371c-8d02-46f7-91b4-0b24397eb0e9",
+      "relation": "classifies"
+    },
+    {
+      "from": "centro:radio-micelio",
+      "to": "taxonomia:quimica",
+      "relation": "has_taxonomy"
+    },
+    {
+      "from": "diccionario:quimica:ontoquim",
+      "to": "concepto:f719c1fd-a381-413a-bbe5-6f0d9b40c88a",
+      "relation": "has_concept"
+    },
+    {
+      "from": "taxonomia:quimica",
+      "to": "concepto:f719c1fd-a381-413a-bbe5-6f0d9b40c88a",
+      "relation": "classifies"
+    },
+    {
+      "from": "diccionario:quimica:ontoquim",
+      "to": "concepto:706804fe-5831-4413-ad7d-e28440993f33",
+      "relation": "has_concept"
+    },
+    {
+      "from": "taxonomia:quimica",
+      "to": "concepto:706804fe-5831-4413-ad7d-e28440993f33",
+      "relation": "classifies"
+    },
+    {
+      "from": "diccionario:quimica:ontoquim",
+      "to": "concepto:7f979df9-d137-4a5f-a676-bfe6e676c170",
+      "relation": "has_concept"
+    },
+    {
+      "from": "taxonomia:quimica",
+      "to": "concepto:7f979df9-d137-4a5f-a676-bfe6e676c170",
+      "relation": "classifies"
+    },
+    {
+      "from": "diccionario:quimica:ontoquim",
+      "to": "concepto:d4499efc-c3f6-4376-8181-450a8262d3d2",
+      "relation": "has_concept"
+    },
+    {
+      "from": "taxonomia:quimica",
+      "to": "concepto:d4499efc-c3f6-4376-8181-450a8262d3d2",
+      "relation": "classifies"
+    },
+    {
+      "from": "diccionario:quimica:ontoquim",
+      "to": "concepto:52cbbf95-5a45-43cb-a89c-e2de61b8e9f0",
+      "relation": "has_concept"
+    },
+    {
+      "from": "taxonomia:quimica",
+      "to": "concepto:52cbbf95-5a45-43cb-a89c-e2de61b8e9f0",
+      "relation": "classifies"
+    },
+    {
+      "from": "diccionario:quimica:ontoquim",
+      "to": "concepto:fcdf071c-7605-462e-b97b-994d58e2f353",
+      "relation": "has_concept"
+    },
+    {
+      "from": "taxonomia:quimica",
+      "to": "concepto:fcdf071c-7605-462e-b97b-994d58e2f353",
+      "relation": "classifies"
+    },
+    {
+      "from": "diccionario:quimica:ontoquim",
+      "to": "concepto:3afcf6aa-4cab-4da6-860c-df95b9ff88ff",
+      "relation": "has_concept"
+    },
+    {
+      "from": "taxonomia:quimica",
+      "to": "concepto:3afcf6aa-4cab-4da6-860c-df95b9ff88ff",
+      "relation": "classifies"
+    },
+    {
+      "from": "centro:radio-micelio",
+      "to": "taxonomia:tradiciones",
+      "relation": "has_taxonomy"
+    },
+    {
+      "from": "concepto:5cf452c6-6041-470e-bf96-8bb067697e90",
+      "to": "concepto:a50e2f1e-0012-4d16-8e71-ed1c5bbfc71d",
+      "relation": "partOf"
+    },
+    {
+      "from": "concepto:954b703a-1286-4db7-a7c3-7f2dee0f07c9",
+      "to": "concepto:9ae261aa-97f0-4ef4-9adf-419ffe1050ed",
+      "relation": "narrower"
+    },
+    {
+      "from": "concepto:954b703a-1286-4db7-a7c3-7f2dee0f07c9",
+      "to": "concepto:8f648a33-92c0-457b-acc7-f077477a5aee",
+      "relation": "related"
+    },
+    {
+      "from": "concepto:9ae261aa-97f0-4ef4-9adf-419ffe1050ed",
+      "to": "concepto:8f648a33-92c0-457b-acc7-f077477a5aee",
+      "relation": "narrower"
+    },
+    {
+      "from": "concepto:8f648a33-92c0-457b-acc7-f077477a5aee",
+      "to": "concepto:e71b6b0c-07ef-4fc4-9c61-21e163346187",
+      "relation": "related"
+    },
+    {
+      "from": "concepto:e71b6b0c-07ef-4fc4-9c61-21e163346187",
+      "to": "concepto:abb98c36-8d0f-469c-8789-14b530234d26",
+      "relation": "related"
+    },
+    {
+      "from": "concepto:a50e2f1e-0012-4d16-8e71-ed1c5bbfc71d",
+      "to": "concepto:abb98c36-8d0f-469c-8789-14b530234d26",
+      "relation": "partOf"
+    },
+    {
+      "from": "concepto:3f4fa5a0-8847-4af6-a2ed-da5701e39abb",
+      "to": "concepto:87190a59-9e40-460f-b213-7e42cf0848b5",
+      "relation": "related"
+    },
+    {
+      "from": "concepto:61078839-6070-4229-a6bd-ec2c6f60a385",
+      "to": "concepto:87190a59-9e40-460f-b213-7e42cf0848b5",
+      "relation": "related"
+    },
+    {
+      "from": "concepto:8d532291-83e0-4186-9378-f8f7403085b8",
+      "to": "concepto:61078839-6070-4229-a6bd-ec2c6f60a385",
+      "relation": "narrower"
+    },
+    {
+      "from": "concepto:8d532291-83e0-4186-9378-f8f7403085b8",
+      "to": "concepto:f1ddbe6d-8f54-48c6-b104-00e7680c159d",
+      "relation": "related"
+    },
+    {
+      "from": "concepto:db5b9658-db8f-4c82-9ecd-dbdb46d2fa10",
+      "to": "concepto:c52414f8-19c3-4020-8fca-e36424a4415b",
+      "relation": "related"
+    },
+    {
+      "from": "concepto:c05f5a0d-42f6-40db-bb8c-03e6e7ff6900",
+      "to": "concepto:c1ad752b-172c-41a1-94fe-584087919576",
+      "relation": "related"
+    },
+    {
+      "from": "concepto:52cbbf95-5a45-43cb-a89c-e2de61b8e9f0",
+      "to": "concepto:7f979df9-d137-4a5f-a676-bfe6e676c170",
+      "relation": "related"
+    },
+    {
+      "from": "concepto:52cbbf95-5a45-43cb-a89c-e2de61b8e9f0",
+      "to": "concepto:3afcf6aa-4cab-4da6-860c-df95b9ff88ff",
+      "relation": "related"
+    },
+    {
+      "from": "concepto:52cbbf95-5a45-43cb-a89c-e2de61b8e9f0",
+      "to": "concepto:fcdf071c-7605-462e-b97b-994d58e2f353",
+      "relation": "related"
+    },
+    {
+      "from": "concepto:52cbbf95-5a45-43cb-a89c-e2de61b8e9f0",
+      "to": "concepto:d4499efc-c3f6-4376-8181-450a8262d3d2",
+      "relation": "related"
+    },
+    {
+      "from": "concepto:3afcf6aa-4cab-4da6-860c-df95b9ff88ff",
+      "to": "concepto:52cbbf95-5a45-43cb-a89c-e2de61b8e9f0",
+      "relation": "narrower"
+    },
+    {
+      "from": "concepto:fcdf071c-7605-462e-b97b-994d58e2f353",
+      "to": "concepto:52cbbf95-5a45-43cb-a89c-e2de61b8e9f0",
+      "relation": "narrower"
+    },
+    {
+      "from": "concepto:e0574823-7f78-4998-bd92-1d59b1abf656",
+      "to": "concepto:0749b554-896d-432b-a21d-743eb744f2d2",
+      "relation": "contiene"
+    },
+    {
+      "from": "concepto:e0574823-7f78-4998-bd92-1d59b1abf656",
+      "to": "concepto:f9ee02a4-4bcd-4454-9def-36b3da2345f4",
+      "relation": "contiene"
+    },
+    {
+      "from": "concepto:e0574823-7f78-4998-bd92-1d59b1abf656",
+      "to": "concepto:c1111623-8392-48a4-8426-f3b714f4a2b6",
+      "relation": "contiene"
+    },
+    {
+      "from": "concepto:0749b554-896d-432b-a21d-743eb744f2d2",
+      "to": "concepto:f9ee02a4-4bcd-4454-9def-36b3da2345f4",
+      "relation": "participa_en"
+    },
+    {
+      "from": "concepto:f9ee02a4-4bcd-4454-9def-36b3da2345f4",
+      "to": "concepto:c1111623-8392-48a4-8426-f3b714f4a2b6",
+      "relation": "ocurre_en"
+    },
+    {
+      "from": "concepto:2b3da8ea-a8c0-4259-982e-6bf4b1d0ef31",
+      "to": "concepto:e0574823-7f78-4998-bd92-1d59b1abf656",
+      "relation": "related"
+    },
+    {
+      "from": "concepto:ad00b8eb-41a0-4222-bc7c-a02f123b622e",
+      "to": "concepto:98793491-4e68-40a6-9343-c30af3ff27ff",
+      "relation": "related"
+    },
+    {
+      "from": "concepto:1077f72a-1bb1-499c-9f61-e7df4b358690",
+      "to": "concepto:c35d189c-515b-46c9-ade6-29f0d66cd989",
+      "relation": "related"
+    },
+    {
+      "from": "diccionario:lengua:quijote",
+      "to": "concepto:82f486c0-98d1-4806-b173-6637f72cd6fb",
+      "relation": "has_concept"
+    },
+    {
+      "from": "concepto:82f486c0-98d1-4806-b173-6637f72cd6fb",
+      "to": "concepto:daee93e5-6ae6-44f0-a805-85a344b43624",
+      "relation": "contiene"
+    },
+    {
+      "from": "concepto:82f486c0-98d1-4806-b173-6637f72cd6fb",
+      "to": "concepto:d2702c7d-2a6a-4ecc-b98f-b3a60e43cb80",
+      "relation": "contiene"
+    },
+    {
+      "from": "concepto:82f486c0-98d1-4806-b173-6637f72cd6fb",
+      "to": "concepto:a4aa9fd2-4b69-4553-b2ca-0ba3aa23fabd",
+      "relation": "contiene"
+    },
+    {
+      "from": "concepto:d2702c7d-2a6a-4ecc-b98f-b3a60e43cb80",
+      "to": "concepto:daee93e5-6ae6-44f0-a805-85a344b43624",
+      "relation": "escudero_de"
+    },
+    {
+      "from": "concepto:daee93e5-6ae6-44f0-a805-85a344b43624",
+      "to": "concepto:d1623417-2ea4-414e-bef0-5cb73f00587e",
+      "relation": "interpreted_as"
+    },
+    {
+      "from": "concepto:daee93e5-6ae6-44f0-a805-85a344b43624",
+      "to": "concepto:ad00b8eb-41a0-4222-bc7c-a02f123b622e",
+      "relation": "interpreted_as"
+    },
+    {
+      "from": "centro:radio-micelio",
+      "to": "proyecto:PFC-2",
+      "relation": "has_project"
+    },
+    {
+      "from": "proyecto:PFC-2",
+      "to": "marcador:bfd1063b-0957-4f4b-8840-9a9740fd38fa",
+      "relation": "marks"
+    },
+    {
+      "from": "marcador:bfd1063b-0957-4f4b-8840-9a9740fd38fa",
+      "to": "concepto:588132fb-c692-4ba3-a48e-8aaf470e0545",
+      "relation": "references_concept"
+    },
+    {
+      "from": "proyecto:PFC-2",
+      "to": "asignatura:musica",
+      "relation": "touches_subject"
+    },
+    {
+      "from": "proyecto:PFC-2",
+      "to": "marcador:1571f5a1-2b88-4e6f-856f-b53874b2508f",
+      "relation": "marks"
+    },
+    {
+      "from": "marcador:1571f5a1-2b88-4e6f-856f-b53874b2508f",
+      "to": "concepto:8f648a33-92c0-457b-acc7-f077477a5aee",
+      "relation": "references_concept"
+    },
+    {
+      "from": "proyecto:PFC-2",
+      "to": "asignatura:micologia",
+      "relation": "touches_subject"
+    },
+    {
+      "from": "proyecto:PFC-2",
+      "to": "marcador:c72d9a4e-4047-45ff-ad9d-223d522fe94a",
+      "relation": "marks"
+    },
+    {
+      "from": "marcador:c72d9a4e-4047-45ff-ad9d-223d522fe94a",
+      "to": "concepto:a50e2f1e-0012-4d16-8e71-ed1c5bbfc71d",
+      "relation": "references_concept"
+    },
+    {
+      "from": "proyecto:PFC-2",
+      "to": "asignatura:micologia",
+      "relation": "touches_subject"
+    },
+    {
+      "from": "proyecto:PFC-2",
+      "to": "marcador:2f6f7039-fd00-44bf-9fa8-e5510d5c3051",
+      "relation": "marks"
+    },
+    {
+      "from": "marcador:2f6f7039-fd00-44bf-9fa8-e5510d5c3051",
+      "to": "concepto:abb98c36-8d0f-469c-8789-14b530234d26",
+      "relation": "references_concept"
+    },
+    {
+      "from": "proyecto:PFC-2",
+      "to": "asignatura:micologia",
+      "relation": "touches_subject"
+    },
+    {
+      "from": "proyecto:PFC-2",
+      "to": "marcador:c5ef54c1-84d4-4596-9cfb-14fc79c9de95",
+      "relation": "marks"
+    },
+    {
+      "from": "marcador:c5ef54c1-84d4-4596-9cfb-14fc79c9de95",
+      "to": "concepto:8999abbd-3f26-4585-9436-a6cae1a40e0e",
+      "relation": "references_concept"
+    },
+    {
+      "from": "proyecto:PFC-2",
+      "to": "asignatura:ciencias-naturales",
+      "relation": "touches_subject"
+    },
+    {
+      "from": "proyecto:PFC-2",
+      "to": "actividad:PFC-2:observar-hongos",
+      "relation": "has_activity"
+    },
+    {
+      "from": "actividad:PFC-2:observar-hongos",
+      "to": "resultado:c373909c-86dc-47fe-8dfa-c2b41c802add",
+      "relation": "produces"
+    },
+    {
+      "from": "centro:radio-micelio",
+      "to": "proyecto:PFC-1",
+      "relation": "has_project"
+    },
+    {
+      "from": "proyecto:PFC-1",
+      "to": "marcador:29808c49-d843-42b7-8aa6-5c39c6dfa1b9",
+      "relation": "marks"
+    },
+    {
+      "from": "marcador:29808c49-d843-42b7-8aa6-5c39c6dfa1b9",
+      "to": "concepto:de864e1c-0ac1-4769-95f7-7fffb1e8542b",
+      "relation": "references_concept"
+    },
+    {
+      "from": "proyecto:PFC-1",
+      "to": "asignatura:musica",
+      "relation": "touches_subject"
+    },
+    {
+      "from": "proyecto:PFC-1",
+      "to": "marcador:7513c101-ca44-4b7a-96d7-5a30b492bf4c",
+      "relation": "marks"
+    },
+    {
+      "from": "marcador:7513c101-ca44-4b7a-96d7-5a30b492bf4c",
+      "to": "concepto:1bfba806-a2c0-46e6-b9b3-ac26d7a3998e",
+      "relation": "references_concept"
+    },
+    {
+      "from": "proyecto:PFC-1",
+      "to": "asignatura:lengua",
+      "relation": "touches_subject"
+    },
+    {
+      "from": "proyecto:PFC-1",
+      "to": "marcador:7132a5a4-7e54-46f8-a0fe-1d40a1c94600",
+      "relation": "marks"
+    },
+    {
+      "from": "marcador:7132a5a4-7e54-46f8-a0fe-1d40a1c94600",
+      "to": "concepto:8d532291-83e0-4186-9378-f8f7403085b8",
+      "relation": "references_concept"
+    },
+    {
+      "from": "proyecto:PFC-1",
+      "to": "asignatura:emociones",
+      "relation": "touches_subject"
+    },
+    {
+      "from": "proyecto:PFC-1",
+      "to": "marcador:5e5026b6-0802-41c6-aa91-feb00ff6bbb3",
+      "relation": "marks"
+    },
+    {
+      "from": "marcador:5e5026b6-0802-41c6-aa91-feb00ff6bbb3",
+      "to": "concepto:61078839-6070-4229-a6bd-ec2c6f60a385",
+      "relation": "references_concept"
+    },
+    {
+      "from": "proyecto:PFC-1",
+      "to": "asignatura:emociones",
+      "relation": "touches_subject"
+    },
+    {
+      "from": "proyecto:PFC-1",
+      "to": "marcador:4371885a-c629-4913-9ace-8a7828a66dc3",
+      "relation": "marks"
+    },
+    {
+      "from": "marcador:4371885a-c629-4913-9ace-8a7828a66dc3",
+      "to": "concepto:3f4fa5a0-8847-4af6-a2ed-da5701e39abb",
+      "relation": "references_concept"
+    },
+    {
+      "from": "proyecto:PFC-1",
+      "to": "asignatura:emociones",
+      "relation": "touches_subject"
+    },
+    {
+      "from": "proyecto:PFC-1",
+      "to": "actividad:PFC-1:analizar-poema",
+      "relation": "has_activity"
+    },
+    {
+      "from": "actividad:PFC-1:analizar-poema",
+      "to": "resultado:8ae72c90-8b46-4d9d-a487-0dac9053c898",
+      "relation": "produces"
+    },
+    {
+      "from": "proyecto:PFC-1",
+      "to": "actividad:PFC-1:observar-hongos",
+      "relation": "has_activity"
+    },
+    {
+      "from": "actividad:PFC-1:observar-hongos",
+      "to": "resultado:c373909c-86dc-47fe-8dfa-c2b41c802add",
+      "relation": "produces"
+    },
+    {
+      "from": "centro:radio-micelio",
+      "to": "proyecto:PFC-3",
+      "relation": "has_project"
+    },
+    {
+      "from": "proyecto:PFC-3",
+      "to": "marcador:3ca4ceb5-1ab9-42e3-9125-503b80319b5f",
+      "relation": "marks"
+    },
+    {
+      "from": "marcador:3ca4ceb5-1ab9-42e3-9125-503b80319b5f",
+      "to": "concepto:31c8c989-8cbd-44a3-9a8e-a95f3c628e08",
+      "relation": "references_concept"
+    },
+    {
+      "from": "proyecto:PFC-3",
+      "to": "asignatura:historia",
+      "relation": "touches_subject"
+    },
+    {
+      "from": "proyecto:PFC-3",
+      "to": "marcador:e36ebd58-4121-4a94-bdc4-cf21e85666f2",
+      "relation": "marks"
+    },
+    {
+      "from": "marcador:e36ebd58-4121-4a94-bdc4-cf21e85666f2",
+      "to": "concepto:a4002b98-017a-42b9-adf0-a8c163189fe3",
+      "relation": "references_concept"
+    },
+    {
+      "from": "proyecto:PFC-3",
+      "to": "asignatura:geografia",
+      "relation": "touches_subject"
+    },
+    {
+      "from": "proyecto:PFC-3",
+      "to": "marcador:58ed8e86-db84-4487-880d-1c264c8a7e47",
+      "relation": "marks"
+    },
+    {
+      "from": "marcador:58ed8e86-db84-4487-880d-1c264c8a7e47",
+      "to": "concepto:2b4b17ae-12a9-4dea-a2bf-55cdb3e41bc0",
+      "relation": "references_concept"
+    },
+    {
+      "from": "proyecto:PFC-3",
+      "to": "asignatura:geografia",
+      "relation": "touches_subject"
+    },
+    {
+      "from": "proyecto:PFC-3",
+      "to": "actividad:PFC-3:mapa-pueblo",
+      "relation": "has_activity"
+    },
+    {
+      "from": "actividad:PFC-3:mapa-pueblo",
+      "to": "resultado:d9241ed1-bdca-4dad-8386-5e3270dbd170",
+      "relation": "produces"
+    }
+  ]
+}
